@@ -1,0 +1,36 @@
+{
+  "name": "su-ke-design-system-preview",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "build:timeline": "node scripts/build-timeline.mjs",
+    "build:pages": "node scripts/build-timeline.mjs --pages",
+    "test:timeline": "node --experimental-strip-types design-qa/workbench/timeline-model.mjs",
+    "preview": "vite preview",
+    "audit:restoration": "node scripts/audit-vue-restoration.mjs",
+    "audit:figma": "node scripts/audit-figma-1to1.mjs --strict",
+    "audit:scope": "node scripts/audit-scoped-figma.mjs",
+    "audit:scope:strict": "node scripts/audit-scoped-figma.mjs --strict",
+    "audit:visual": "node scripts/visual-regression.mjs",
+    "audit:visual:strict": "node scripts/visual-regression.mjs --strict",
+    "audit:visual:scope": "node scripts/visual-regression.mjs --manifest=design-qa/scoped-visual-regression.json --report=design-qa/scoped-visual-regression-results.json",
+    "audit:visual:scope:strict": "node scripts/visual-regression.mjs --manifest=design-qa/scoped-visual-regression.json --report=design-qa/scoped-visual-regression-results.json --strict",
+    "audit:tokens": "node scripts/audit-design-tokens.mjs"
+  },
+  "dependencies": {
+    "@floating-ui/dom": "^1.8.0",
+    "@icon-park/vue-next": "^1.4.2",
+    "element-plus": "^2.14.7",
+    "vue": "^3.5.44"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.10",
+    "@vitejs/plugin-vue-jsx": "^5.1.6",
+    "html-to-image": "^1.11.13",
+    "typescript": "latest",
+    "vite": "latest"
+  }
+}

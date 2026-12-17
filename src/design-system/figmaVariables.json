@@ -1,0 +1,3402 @@
+{
+  "source": {
+    "fileKey": "siFKnzcTZCANFZz5mgP2Fw",
+    "fileName": "13. 数字人 - 速课_组件库_Web端（温汉清）",
+    "readAt": "2026-11-05",
+    "scope": "all-local-variables",
+    "collections": 5,
+    "variableCount": 172,
+    "aliasCount": 81,
+    "referencedVariableCount": 1
+  },
+  "collections": [
+    {
+      "id": "VariableCollectionId:723:4390",
+      "name": "color 色彩",
+      "modes": [
+        {
+          "name": "light",
+          "modeId": "723:0"
+        }
+      ],
+      "defaultModeId": "723:0",
+      "variableIds": [
+        "VariableID:723:4392",
+        "VariableID:723:4393",
+        "VariableID:723:4394",
+        "VariableID:723:4395",
+        "VariableID:723:4396",
+        "VariableID:723:4397",
+        "VariableID:723:4398",
+        "VariableID:723:4399",
+        "VariableID:723:4400",
+        "VariableID:723:4401",
+        "VariableID:723:4402",
+        "VariableID:723:4403",
+        "VariableID:723:4404",
+        "VariableID:723:4405",
+        "VariableID:723:4406",
+        "VariableID:723:4407",
+        "VariableID:723:4408",
+        "VariableID:723:4409",
+        "VariableID:723:4410",
+        "VariableID:723:4411",
+        "VariableID:723:4412",
+        "VariableID:730:5605",
+        "VariableID:730:5606",
+        "VariableID:730:5607",
+        "VariableID:730:5608",
+        "VariableID:730:5609",
+        "VariableID:730:5610",
+        "VariableID:730:5611",
+        "VariableID:730:5612",
+        "VariableID:730:5613",
+        "VariableID:730:5614",
+        "VariableID:730:5615",
+        "VariableID:730:5616",
+        "VariableID:730:5617",
+        "VariableID:730:5618",
+        "VariableID:730:5619",
+        "VariableID:730:5620",
+        "VariableID:730:5621",
+        "VariableID:730:5622",
+        "VariableID:730:5623",
+        "VariableID:730:5624",
+        "VariableID:730:5625",
+        "VariableID:730:5626",
+        "VariableID:730:5627"
+      ]
+    },
+    {
+      "id": "VariableCollectionId:723:4391",
+      "name": "basic 基础",
+      "modes": [
+        {
+          "name": "light",
+          "modeId": "723:1"
+        }
+      ],
+      "defaultModeId": "723:1",
+      "variableIds": [
+        "VariableID:723:4413",
+        "VariableID:723:4414",
+        "VariableID:723:4415",
+        "VariableID:723:4416",
+        "VariableID:723:4417",
+        "VariableID:723:4418",
+        "VariableID:723:4419",
+        "VariableID:723:4420",
+        "VariableID:723:4421",
+        "VariableID:723:4422",
+        "VariableID:723:4423",
+        "VariableID:723:4424",
+        "VariableID:723:4425",
+        "VariableID:723:4426",
+        "VariableID:723:4427",
+        "VariableID:723:4428",
+        "VariableID:723:4429",
+        "VariableID:723:4430",
+        "VariableID:723:4431",
+        "VariableID:723:4432",
+        "VariableID:730:5629",
+        "VariableID:730:5630",
+        "VariableID:730:5631",
+        "VariableID:730:5632",
+        "VariableID:730:5633",
+        "VariableID:730:5634",
+        "VariableID:730:5635",
+        "VariableID:730:5636",
+        "VariableID:730:5637",
+        "VariableID:730:5638",
+        "VariableID:730:5639",
+        "VariableID:730:5640",
+        "VariableID:730:5641",
+        "VariableID:730:5642",
+        "VariableID:730:5643",
+        "VariableID:730:5644",
+        "VariableID:730:5645",
+        "VariableID:730:5646",
+        "VariableID:730:5647",
+        "VariableID:730:5648",
+        "VariableID:730:5649",
+        "VariableID:730:5650",
+        "VariableID:730:5651",
+        "VariableID:730:5652",
+        "VariableID:730:5653",
+        "VariableID:730:5654",
+        "VariableID:730:5655",
+        "VariableID:730:5656",
+        "VariableID:730:5657",
+        "VariableID:730:5658",
+        "VariableID:730:5659",
+        "VariableID:730:5660",
+        "VariableID:730:5661",
+        "VariableID:730:5662",
+        "VariableID:730:5663"
+      ]
+    },
+    {
+      "id": "VariableCollectionId:733:5605",
+      "name": "font 字体",
+      "modes": [
+        {
+          "name": "base",
+          "modeId": "733:0"
+        }
+      ],
+      "defaultModeId": "733:0",
+      "variableIds": [
+        "VariableID:733:5606",
+        "VariableID:733:5607",
+        "VariableID:733:5608",
+        "VariableID:733:5609",
+        "VariableID:733:5611",
+        "VariableID:733:5612",
+        "VariableID:733:5613",
+        "VariableID:733:5614",
+        "VariableID:733:5615",
+        "VariableID:733:5616",
+        "VariableID:733:5617",
+        "VariableID:733:5618",
+        "VariableID:733:5619",
+        "VariableID:733:5620",
+        "VariableID:733:5621",
+        "VariableID:733:5622"
+      ]
+    },
+    {
+      "id": "VariableCollectionId:733:5623",
+      "name": "radius 圆角",
+      "modes": [
+        {
+          "name": "base",
+          "modeId": "733:1"
+        }
+      ],
+      "defaultModeId": "733:1",
+      "variableIds": [
+        "VariableID:733:5624",
+        "VariableID:733:5625",
+        "VariableID:733:5627",
+        "VariableID:733:5628",
+        "VariableID:733:5629",
+        "VariableID:733:5630",
+        "VariableID:733:5631",
+        "VariableID:733:5632",
+        "VariableID:733:5633",
+        "VariableID:733:5634",
+        "VariableID:733:5635",
+        "VariableID:733:5636",
+        "VariableID:733:5638"
+      ]
+    },
+    {
+      "id": "VariableCollectionId:733:5639",
+      "name": "size 尺寸",
+      "modes": [
+        {
+          "name": "base",
+          "modeId": "733:2"
+        }
+      ],
+      "defaultModeId": "733:2",
+      "variableIds": [
+        "VariableID:733:5640",
+        "VariableID:733:5641",
+        "VariableID:733:5642",
+        "VariableID:733:5643",
+        "VariableID:733:5644",
+        "VariableID:733:5645",
+        "VariableID:733:5646",
+        "VariableID:1520:3403",
+        "VariableID:1520:3405",
+        "VariableID:733:5648",
+        "VariableID:733:5650",
+        "VariableID:733:5651",
+        "VariableID:733:5652",
+        "VariableID:733:5653",
+        "VariableID:733:5654",
+        "VariableID:733:5655",
+        "VariableID:733:5657",
+        "VariableID:733:5659",
+        "VariableID:733:5660",
+        "VariableID:733:5661",
+        "VariableID:733:5662",
+        "VariableID:733:5663",
+        "VariableID:733:5664",
+        "VariableID:733:5665",
+        "VariableID:733:5666",
+        "VariableID:733:5667",
+        "VariableID:733:5668",
+        "VariableID:733:5669",
+        "VariableID:733:5670",
+        "VariableID:733:5671",
+        "VariableID:733:5672",
+        "VariableID:733:5673",
+        "VariableID:733:5675",
+        "VariableID:733:5676",
+        "VariableID:733:5677",
+        "VariableID:733:5678",
+        "VariableID:733:5679",
+        "VariableID:733:5680",
+        "VariableID:733:5681",
+        "VariableID:733:5682",
+        "VariableID:733:5683",
+        "VariableID:733:5685",
+        "VariableID:733:5687",
+        "VariableID:733:5688"
+      ]
+    }
+  ],
+  "referencedVariables": [
+    {
+      "id": "VariableID:730:5628",
+      "name": "基础色/common/mask",
+      "type": "COLOR",
+      "values": {
+        "723:0": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 0.6000000238418579
+        }
+      },
+      "collectionId": "VariableCollectionId:723:4390",
+      "remote": false
+    }
+  ],
+  "records": [
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:723:4413",
+      "name": "基础投影/基础投影1/color",
+      "description": "基础投影1 的投影颜色",
+      "type": "COLOR",
+      "scopes": [
+        "EFFECT_COLOR"
+      ],
+      "value": "rgba(0, 0, 0, 0.1)",
+      "resolvedValue": "rgba(0, 0, 0, 0.1)",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-shadow-level-1-color)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:723:4414",
+      "name": "基础投影/基础投影1/offset-x",
+      "description": "复合阴影「基础投影1」的水平偏移",
+      "type": "FLOAT",
+      "scopes": [
+        "EFFECT_FLOAT"
+      ],
+      "value": 0,
+      "resolvedValue": 0,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-shadow-level-1-offset-x)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:723:4415",
+      "name": "基础投影/基础投影1/offset-y",
+      "description": "复合阴影「基础投影1」的垂直偏移",
+      "type": "FLOAT",
+      "scopes": [
+        "EFFECT_FLOAT"
+      ],
+      "value": 1,
+      "resolvedValue": 1,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-shadow-level-1-offset-y)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:723:4416",
+      "name": "基础投影/基础投影1/blur",
+      "description": "复合阴影「基础投影1」的模糊半径",
+      "type": "FLOAT",
+      "scopes": [
+        "EFFECT_FLOAT"
+      ],
+      "value": 4,
+      "resolvedValue": 4,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-shadow-level-1-blur)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:723:4417",
+      "name": "基础投影/基础投影1/spread",
+      "description": "复合阴影「基础投影1」的扩散半径",
+      "type": "FLOAT",
+      "scopes": [
+        "EFFECT_FLOAT"
+      ],
+      "value": 0,
+      "resolvedValue": 0,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-shadow-level-1-spread)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:723:4418",
+      "name": "基础投影/基础投影2/color",
+      "description": "基础投影2 的投影颜色",
+      "type": "COLOR",
+      "scopes": [
+        "EFFECT_COLOR"
+      ],
+      "value": "rgba(0, 0, 0, 0.1)",
+      "resolvedValue": "rgba(0, 0, 0, 0.1)",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-shadow-level-2-color)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:723:4419",
+      "name": "基础投影/基础投影2/offset-x",
+      "description": "复合阴影「基础投影2」的水平偏移",
+      "type": "FLOAT",
+      "scopes": [
+        "EFFECT_FLOAT"
+      ],
+      "value": 0,
+      "resolvedValue": 0,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-shadow-level-2-offset-x)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:723:4420",
+      "name": "基础投影/基础投影2/offset-y",
+      "description": "复合阴影「基础投影2」的垂直偏移",
+      "type": "FLOAT",
+      "scopes": [
+        "EFFECT_FLOAT"
+      ],
+      "value": 3,
+      "resolvedValue": 3,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-shadow-level-2-offset-y)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:723:4421",
+      "name": "基础投影/基础投影2/blur",
+      "description": "复合阴影「基础投影2」的模糊半径",
+      "type": "FLOAT",
+      "scopes": [
+        "EFFECT_FLOAT"
+      ],
+      "value": 8,
+      "resolvedValue": 8,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-shadow-level-2-blur)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:723:4422",
+      "name": "基础投影/基础投影2/spread",
+      "description": "复合阴影「基础投影2」的扩散半径",
+      "type": "FLOAT",
+      "scopes": [
+        "EFFECT_FLOAT"
+      ],
+      "value": 0,
+      "resolvedValue": 0,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-shadow-level-2-spread)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:723:4423",
+      "name": "基础投影/中层投影/color",
+      "description": "中层投影 的投影颜色",
+      "type": "COLOR",
+      "scopes": [
+        "EFFECT_COLOR"
+      ],
+      "value": "rgba(0, 0, 0, 0.15)",
+      "resolvedValue": "rgba(0, 0, 0, 0.15)",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-shadow-level-middle-color)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:723:4424",
+      "name": "基础投影/中层投影/offset-x",
+      "description": "复合阴影「中层投影」的水平偏移",
+      "type": "FLOAT",
+      "scopes": [
+        "EFFECT_FLOAT"
+      ],
+      "value": 0,
+      "resolvedValue": 0,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-shadow-level-middle-offset-x)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:723:4425",
+      "name": "基础投影/中层投影/offset-y",
+      "description": "复合阴影「中层投影」的垂直偏移",
+      "type": "FLOAT",
+      "scopes": [
+        "EFFECT_FLOAT"
+      ],
+      "value": 6,
+      "resolvedValue": 6,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-shadow-level-middle-offset-y)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:723:4426",
+      "name": "基础投影/中层投影/blur",
+      "description": "复合阴影「中层投影」的模糊半径",
+      "type": "FLOAT",
+      "scopes": [
+        "EFFECT_FLOAT"
+      ],
+      "value": 24,
+      "resolvedValue": 24,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-shadow-level-middle-blur)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:723:4427",
+      "name": "基础投影/中层投影/spread",
+      "description": "复合阴影「中层投影」的扩散半径",
+      "type": "FLOAT",
+      "scopes": [
+        "EFFECT_FLOAT"
+      ],
+      "value": 0,
+      "resolvedValue": 0,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-shadow-level-middle-spread)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:723:4428",
+      "name": "基础投影/高亮投影/color",
+      "description": "高亮投影 的投影颜色",
+      "type": "COLOR",
+      "scopes": [
+        "EFFECT_COLOR"
+      ],
+      "value": "rgba(0, 87, 255, 0.2)",
+      "resolvedValue": "rgba(0, 87, 255, 0.2)",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-shadow-highlight-color)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:723:4429",
+      "name": "基础投影/高亮投影/offset-x",
+      "description": "复合阴影「高亮投影」的水平偏移",
+      "type": "FLOAT",
+      "scopes": [
+        "EFFECT_FLOAT"
+      ],
+      "value": 0,
+      "resolvedValue": 0,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-shadow-highlight-offset-x)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:723:4430",
+      "name": "基础投影/高亮投影/offset-y",
+      "description": "复合阴影「高亮投影」的垂直偏移",
+      "type": "FLOAT",
+      "scopes": [
+        "EFFECT_FLOAT"
+      ],
+      "value": 8,
+      "resolvedValue": 8,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-shadow-highlight-offset-y)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:723:4431",
+      "name": "基础投影/高亮投影/blur",
+      "description": "复合阴影「高亮投影」的模糊半径",
+      "type": "FLOAT",
+      "scopes": [
+        "EFFECT_FLOAT"
+      ],
+      "value": 16,
+      "resolvedValue": 16,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-shadow-highlight-blur)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:723:4432",
+      "name": "基础投影/高亮投影/spread",
+      "description": "复合阴影「高亮投影」的扩散半径",
+      "type": "FLOAT",
+      "scopes": [
+        "EFFECT_FLOAT"
+      ],
+      "value": 0,
+      "resolvedValue": 0,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-shadow-highlight-spread)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5629",
+      "name": "基础颜色拓展/brand/brand-color",
+      "description": "语义别名 → 基础色/brand/1",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/brand/1",
+      "resolvedValue": "#0057FF",
+      "alias": "基础色/brand/1",
+      "aliasId": "VariableID:730:5605",
+      "codeSyntax": "var(--dh-semantic-brand-brand-color)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5630",
+      "name": "基础颜色拓展/brand/brand-color-hover",
+      "description": "语义别名 → 基础色/brand/2",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/brand/2",
+      "resolvedValue": "rgba(0, 87, 255, 0.8)",
+      "alias": "基础色/brand/2",
+      "aliasId": "VariableID:730:5606",
+      "codeSyntax": "var(--dh-semantic-brand-brand-color-hover)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5631",
+      "name": "基础颜色拓展/brand/brand-color-disabled",
+      "description": "语义别名 → 基础色/brand/3",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/brand/3",
+      "resolvedValue": "rgba(0, 87, 255, 0.4)",
+      "alias": "基础色/brand/3",
+      "aliasId": "VariableID:730:5607",
+      "codeSyntax": "var(--dh-semantic-brand-brand-color-disabled)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5632",
+      "name": "基础颜色拓展/brand/brand-color-light-hover",
+      "description": "语义别名 → 基础色/brand/4",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/brand/4",
+      "resolvedValue": "#E5EEFF",
+      "alias": "基础色/brand/4",
+      "aliasId": "VariableID:730:5608",
+      "codeSyntax": "var(--dh-semantic-brand-brand-color-light-hover)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5633",
+      "name": "基础颜色拓展/brand/brand-color-light",
+      "description": "语义别名 → 基础色/brand/5",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/brand/5",
+      "resolvedValue": "rgba(0, 87, 255, 0.05)",
+      "alias": "基础色/brand/5",
+      "aliasId": "VariableID:730:5609",
+      "codeSyntax": "var(--dh-semantic-brand-brand-color-light)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5634",
+      "name": "基础颜色拓展/brand/brand-color-focus",
+      "description": "语义别名 → 基础色/brand/3",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/brand/3",
+      "resolvedValue": "rgba(0, 87, 255, 0.4)",
+      "alias": "基础色/brand/3",
+      "aliasId": "VariableID:730:5607",
+      "codeSyntax": "var(--dh-semantic-brand-brand-color-focus)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5635",
+      "name": "文本颜色/text-color-primary",
+      "description": "语义别名 → 基础色/gray/1",
+      "type": "COLOR",
+      "scopes": [
+        "SHAPE_FILL",
+        "TEXT_FILL"
+      ],
+      "value": "基础色/gray/1",
+      "resolvedValue": "#101114",
+      "alias": "基础色/gray/1",
+      "aliasId": "VariableID:730:5613",
+      "codeSyntax": "var(--dh-text-text-color-primary)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5636",
+      "name": "文本颜色/text-color-secondary",
+      "description": "语义别名 → 基础色/gray/2",
+      "type": "COLOR",
+      "scopes": [
+        "SHAPE_FILL",
+        "TEXT_FILL"
+      ],
+      "value": "基础色/gray/2",
+      "resolvedValue": "#525766",
+      "alias": "基础色/gray/2",
+      "aliasId": "VariableID:730:5614",
+      "codeSyntax": "var(--dh-text-text-color-secondary)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5637",
+      "name": "文本颜色/text-color-placeholder",
+      "description": "语义别名 → 基础色/gray/3",
+      "type": "COLOR",
+      "scopes": [
+        "SHAPE_FILL",
+        "TEXT_FILL"
+      ],
+      "value": "基础色/gray/3",
+      "resolvedValue": "#797B80",
+      "alias": "基础色/gray/3",
+      "aliasId": "VariableID:730:5615",
+      "codeSyntax": "var(--dh-text-text-color-placeholder)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5638",
+      "name": "文本颜色/text-color-disabled",
+      "description": "语义别名 → 基础色/gray/4",
+      "type": "COLOR",
+      "scopes": [
+        "SHAPE_FILL",
+        "TEXT_FILL"
+      ],
+      "value": "基础色/gray/4",
+      "resolvedValue": "#B0B3BD",
+      "alias": "基础色/gray/4",
+      "aliasId": "VariableID:730:5616",
+      "codeSyntax": "var(--dh-text-text-color-disabled)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5639",
+      "name": "文本颜色/text-color-brand",
+      "description": "语义别名 → 基础色/brand/1",
+      "type": "COLOR",
+      "scopes": [
+        "SHAPE_FILL",
+        "TEXT_FILL"
+      ],
+      "value": "基础色/brand/1",
+      "resolvedValue": "#0057FF",
+      "alias": "基础色/brand/1",
+      "aliasId": "VariableID:730:5605",
+      "codeSyntax": "var(--dh-text-text-color-brand)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5640",
+      "name": "文本颜色/text-color-anti",
+      "description": "语义别名 → 基础色/common/white",
+      "type": "COLOR",
+      "scopes": [
+        "SHAPE_FILL",
+        "TEXT_FILL"
+      ],
+      "value": "基础色/common/white",
+      "resolvedValue": "#FFFFFF",
+      "alias": "基础色/common/white",
+      "aliasId": "VariableID:730:5626",
+      "codeSyntax": "var(--dh-text-text-color-anti)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5641",
+      "name": "图标颜色/icon-color-primary",
+      "description": "语义别名 → 基础色/gray/1",
+      "type": "COLOR",
+      "scopes": [
+        "SHAPE_FILL",
+        "STROKE_COLOR"
+      ],
+      "value": "基础色/gray/1",
+      "resolvedValue": "#101114",
+      "alias": "基础色/gray/1",
+      "aliasId": "VariableID:730:5613",
+      "codeSyntax": "var(--dh-icon-icon-color-primary)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5642",
+      "name": "图标颜色/icon-color-secondary",
+      "description": "语义别名 → 基础色/gray/3",
+      "type": "COLOR",
+      "scopes": [
+        "SHAPE_FILL",
+        "STROKE_COLOR"
+      ],
+      "value": "基础色/gray/3",
+      "resolvedValue": "#797B80",
+      "alias": "基础色/gray/3",
+      "aliasId": "VariableID:730:5615",
+      "codeSyntax": "var(--dh-icon-icon-color-secondary)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5643",
+      "name": "图标颜色/icon-color-disabled",
+      "description": "语义别名 → 基础色/gray/4",
+      "type": "COLOR",
+      "scopes": [
+        "SHAPE_FILL",
+        "STROKE_COLOR"
+      ],
+      "value": "基础色/gray/4",
+      "resolvedValue": "#B0B3BD",
+      "alias": "基础色/gray/4",
+      "aliasId": "VariableID:730:5616",
+      "codeSyntax": "var(--dh-icon-icon-color-disabled)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5644",
+      "name": "图标颜色/icon-color-brand",
+      "description": "语义别名 → 基础色/brand/1",
+      "type": "COLOR",
+      "scopes": [
+        "SHAPE_FILL",
+        "STROKE_COLOR"
+      ],
+      "value": "基础色/brand/1",
+      "resolvedValue": "#0057FF",
+      "alias": "基础色/brand/1",
+      "aliasId": "VariableID:730:5605",
+      "codeSyntax": "var(--dh-icon-icon-color-brand)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5645",
+      "name": "背景色/bg-color-page",
+      "description": "语义别名 → 基础色/gray/7",
+      "type": "COLOR",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "value": "基础色/gray/7",
+      "resolvedValue": "#F1F2F5",
+      "alias": "基础色/gray/7",
+      "aliasId": "VariableID:730:5619",
+      "codeSyntax": "var(--dh-background-bg-color-page)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5646",
+      "name": "背景色/bg-color-container",
+      "description": "语义别名 → 基础色/common/white",
+      "type": "COLOR",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "value": "基础色/common/white",
+      "resolvedValue": "#FFFFFF",
+      "alias": "基础色/common/white",
+      "aliasId": "VariableID:730:5626",
+      "codeSyntax": "var(--dh-background-bg-color-container)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5647",
+      "name": "背景色/bg-color-container-hover",
+      "description": "语义别名 → 基础色/gray/7",
+      "type": "COLOR",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "value": "基础色/gray/7",
+      "resolvedValue": "#F1F2F5",
+      "alias": "基础色/gray/7",
+      "aliasId": "VariableID:730:5619",
+      "codeSyntax": "var(--dh-background-bg-color-container-hover)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5648",
+      "name": "背景色/bg-color-component",
+      "description": "语义别名 → 基础色/gray/6",
+      "type": "COLOR",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "value": "基础色/gray/6",
+      "resolvedValue": "#EAECF2",
+      "alias": "基础色/gray/6",
+      "aliasId": "VariableID:730:5618",
+      "codeSyntax": "var(--dh-background-bg-color-component)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5649",
+      "name": "背景色/bg-color-component-hover",
+      "description": "语义别名 → 基础色/gray/5",
+      "type": "COLOR",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "value": "基础色/gray/5",
+      "resolvedValue": "#D9D9D9",
+      "alias": "基础色/gray/5",
+      "aliasId": "VariableID:730:5617",
+      "codeSyntax": "var(--dh-background-bg-color-component-hover)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5650",
+      "name": "背景色/bg-color-component-disabled",
+      "description": "语义别名 → 基础色/gray/7",
+      "type": "COLOR",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "value": "基础色/gray/7",
+      "resolvedValue": "#F1F2F5",
+      "alias": "基础色/gray/7",
+      "aliasId": "VariableID:730:5619",
+      "codeSyntax": "var(--dh-background-bg-color-component-disabled)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5651",
+      "name": "背景色/bg-color-container-select",
+      "description": "语义别名 → 基础色/brand/4",
+      "type": "COLOR",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "value": "基础色/brand/4",
+      "resolvedValue": "#E5EEFF",
+      "alias": "基础色/brand/4",
+      "aliasId": "VariableID:730:5608",
+      "codeSyntax": "var(--dh-background-bg-color-container-select)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5652",
+      "name": "背景色/bg-color-brand-light",
+      "description": "语义别名 → 基础色/brand/5",
+      "type": "COLOR",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "value": "基础色/brand/5",
+      "resolvedValue": "rgba(0, 87, 255, 0.05)",
+      "alias": "基础色/brand/5",
+      "aliasId": "VariableID:730:5609",
+      "codeSyntax": "var(--dh-background-bg-color-brand-light)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5653",
+      "name": "边框/component-border",
+      "description": "语义别名 → 基础色/gray/5",
+      "type": "COLOR",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "value": "基础色/gray/5",
+      "resolvedValue": "#D9D9D9",
+      "alias": "基础色/gray/5",
+      "aliasId": "VariableID:730:5617",
+      "codeSyntax": "var(--dh-border-component-border)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5654",
+      "name": "边框/component-border-subtle",
+      "description": "语义别名 → 基础色/gray/6",
+      "type": "COLOR",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "value": "基础色/gray/6",
+      "resolvedValue": "#EAECF2",
+      "alias": "基础色/gray/6",
+      "aliasId": "VariableID:730:5618",
+      "codeSyntax": "var(--dh-border-component-border-subtle)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5655",
+      "name": "边框/component-border-strong",
+      "description": "语义别名 → 基础色/gray/4",
+      "type": "COLOR",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "value": "基础色/gray/4",
+      "resolvedValue": "#B0B3BD",
+      "alias": "基础色/gray/4",
+      "aliasId": "VariableID:730:5616",
+      "codeSyntax": "var(--dh-border-component-border-strong)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5656",
+      "name": "边框/component-border-brand",
+      "description": "语义别名 → 基础色/brand/1",
+      "type": "COLOR",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "value": "基础色/brand/1",
+      "resolvedValue": "#0057FF",
+      "alias": "基础色/brand/1",
+      "aliasId": "VariableID:730:5605",
+      "codeSyntax": "var(--dh-border-component-border-brand)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5657",
+      "name": "基础颜色拓展/success/success-color",
+      "description": "语义别名 → 基础色/status/success",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/status/success",
+      "resolvedValue": "#52C1B4",
+      "alias": "基础色/status/success",
+      "aliasId": "VariableID:730:5620",
+      "codeSyntax": "var(--dh-semantic-success-success-color)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5658",
+      "name": "基础颜色拓展/error/error-color",
+      "description": "语义别名 → 基础色/status/error",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/status/error",
+      "resolvedValue": "#EA5B41",
+      "alias": "基础色/status/error",
+      "aliasId": "VariableID:730:5621",
+      "codeSyntax": "var(--dh-semantic-error-error-color)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5659",
+      "name": "基础颜色拓展/warning/warning-color",
+      "description": "语义别名 → 基础色/status/warning",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/status/warning",
+      "resolvedValue": "#FF9900",
+      "alias": "基础色/status/warning",
+      "aliasId": "VariableID:730:5622",
+      "codeSyntax": "var(--dh-semantic-warning-warning-color)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5660",
+      "name": "基础颜色拓展/caution/caution-color",
+      "description": "语义别名 → 基础色/status/caution",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/status/caution",
+      "resolvedValue": "#FFD600",
+      "alias": "基础色/status/caution",
+      "aliasId": "VariableID:730:5623",
+      "codeSyntax": "var(--dh-semantic-caution-caution-color)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5661",
+      "name": "基础颜色拓展/progress/progress-color",
+      "description": "语义别名 → 基础色/status/info",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/status/info",
+      "resolvedValue": "#00A2FF",
+      "alias": "基础色/status/info",
+      "aliasId": "VariableID:730:5624",
+      "codeSyntax": "var(--dh-semantic-info-info-color)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5662",
+      "name": "基础颜色拓展/accent/accent-color",
+      "description": "语义别名 → 基础色/status/accent",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/status/accent",
+      "resolvedValue": "#903DA8",
+      "alias": "基础色/status/accent",
+      "aliasId": "VariableID:730:5625",
+      "codeSyntax": "var(--dh-semantic-accent-accent-color)"
+    },
+    {
+      "collection": "basic 基础",
+      "collectionId": "VariableCollectionId:723:4391",
+      "mode": "light",
+      "modeId": "723:1",
+      "figmaId": "VariableID:730:5663",
+      "name": "遮罩/mask-active",
+      "description": "语义别名 → 基础色/common/mask",
+      "type": "COLOR",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "value": "基础色/common/mask",
+      "resolvedValue": "rgba(0, 0, 0, 0.6)",
+      "alias": "基础色/common/mask",
+      "aliasId": "VariableID:730:5628",
+      "codeSyntax": "var(--dh-mask-mask-active)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:723:4392",
+      "name": "主题色/主题色1",
+      "description": "兼容别名 → 基础色/brand/1",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/brand/1",
+      "resolvedValue": "#0057FF",
+      "alias": "基础色/brand/1",
+      "aliasId": "VariableID:730:5605",
+      "codeSyntax": "var(--dh-color-brand-1)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:723:4393",
+      "name": "主题色/主题色2",
+      "description": "兼容别名 → 基础色/brand/2",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/brand/2",
+      "resolvedValue": "rgba(0, 87, 255, 0.8)",
+      "alias": "基础色/brand/2",
+      "aliasId": "VariableID:730:5606",
+      "codeSyntax": "var(--dh-color-brand-2)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:723:4394",
+      "name": "主题色/主题色3",
+      "description": "兼容别名 → 基础色/brand/3",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/brand/3",
+      "resolvedValue": "rgba(0, 87, 255, 0.4)",
+      "alias": "基础色/brand/3",
+      "aliasId": "VariableID:730:5607",
+      "codeSyntax": "var(--dh-color-brand-3)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:723:4395",
+      "name": "主题色/主题色4",
+      "description": "兼容别名 → 基础色/brand/4",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/brand/4",
+      "resolvedValue": "#E5EEFF",
+      "alias": "基础色/brand/4",
+      "aliasId": "VariableID:730:5608",
+      "codeSyntax": "var(--dh-color-brand-4)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:723:4396",
+      "name": "主题色/主题色5",
+      "description": "兼容别名 → 基础色/brand/5",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/brand/5",
+      "resolvedValue": "rgba(0, 87, 255, 0.05)",
+      "alias": "基础色/brand/5",
+      "aliasId": "VariableID:730:5609",
+      "codeSyntax": "var(--dh-color-brand-5)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:723:4397",
+      "name": "辅助色/辅助色1",
+      "description": "兼容别名 → 基础色/auxiliary/1",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/auxiliary/1",
+      "resolvedValue": "#0D1839",
+      "alias": "基础色/auxiliary/1",
+      "aliasId": "VariableID:730:5610",
+      "codeSyntax": "var(--dh-color-auxiliary-1)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:723:4398",
+      "name": "辅助色/辅助色2",
+      "description": "兼容别名 → 基础色/auxiliary/2",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/auxiliary/2",
+      "resolvedValue": "#3D4766",
+      "alias": "基础色/auxiliary/2",
+      "aliasId": "VariableID:730:5611",
+      "codeSyntax": "var(--dh-color-auxiliary-2)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:723:4399",
+      "name": "辅助色/辅助色3",
+      "description": "兼容别名 → 基础色/auxiliary/3",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/auxiliary/3",
+      "resolvedValue": "#7D8AB2",
+      "alias": "基础色/auxiliary/3",
+      "aliasId": "VariableID:730:5612",
+      "codeSyntax": "var(--dh-color-auxiliary-3)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:723:4400",
+      "name": "灰度色/灰度色1",
+      "description": "兼容别名 → 基础色/gray/1",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/gray/1",
+      "resolvedValue": "#101114",
+      "alias": "基础色/gray/1",
+      "aliasId": "VariableID:730:5613",
+      "codeSyntax": "var(--dh-color-gray-1)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:723:4401",
+      "name": "灰度色/灰度色2",
+      "description": "兼容别名 → 基础色/gray/2",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/gray/2",
+      "resolvedValue": "#525766",
+      "alias": "基础色/gray/2",
+      "aliasId": "VariableID:730:5614",
+      "codeSyntax": "var(--dh-color-gray-2)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:723:4402",
+      "name": "灰度色/灰度色3",
+      "description": "兼容别名 → 基础色/gray/3",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/gray/3",
+      "resolvedValue": "#797B80",
+      "alias": "基础色/gray/3",
+      "aliasId": "VariableID:730:5615",
+      "codeSyntax": "var(--dh-color-gray-3)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:723:4403",
+      "name": "灰度色/灰度色4",
+      "description": "兼容别名 → 基础色/gray/4",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/gray/4",
+      "resolvedValue": "#B0B3BD",
+      "alias": "基础色/gray/4",
+      "aliasId": "VariableID:730:5616",
+      "codeSyntax": "var(--dh-color-gray-4)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:723:4404",
+      "name": "灰度色/灰度色5",
+      "description": "兼容别名 → 基础色/gray/5",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/gray/5",
+      "resolvedValue": "#D9D9D9",
+      "alias": "基础色/gray/5",
+      "aliasId": "VariableID:730:5617",
+      "codeSyntax": "var(--dh-color-gray-5)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:723:4405",
+      "name": "灰度色/灰度色6",
+      "description": "兼容别名 → 基础色/gray/6",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/gray/6",
+      "resolvedValue": "#EAECF2",
+      "alias": "基础色/gray/6",
+      "aliasId": "VariableID:730:5618",
+      "codeSyntax": "var(--dh-color-gray-6)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:723:4406",
+      "name": "灰度色/灰度色7",
+      "description": "兼容别名 → 基础色/gray/7",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/gray/7",
+      "resolvedValue": "#F1F2F5",
+      "alias": "基础色/gray/7",
+      "aliasId": "VariableID:730:5619",
+      "codeSyntax": "var(--dh-color-gray-7)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:723:4407",
+      "name": "功能色/功能色1",
+      "description": "兼容别名 → 基础色/status/success",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/status/success",
+      "resolvedValue": "#52C1B4",
+      "alias": "基础色/status/success",
+      "aliasId": "VariableID:730:5620",
+      "codeSyntax": "var(--dh-color-status-success)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:723:4408",
+      "name": "功能色/功能色2",
+      "description": "兼容别名 → 基础色/status/error",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/status/error",
+      "resolvedValue": "#EA5B41",
+      "alias": "基础色/status/error",
+      "aliasId": "VariableID:730:5621",
+      "codeSyntax": "var(--dh-color-status-error)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:723:4409",
+      "name": "功能色/功能色3",
+      "description": "兼容别名 → 基础色/status/warning",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/status/warning",
+      "resolvedValue": "#FF9900",
+      "alias": "基础色/status/warning",
+      "aliasId": "VariableID:730:5622",
+      "codeSyntax": "var(--dh-color-status-warning)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:723:4410",
+      "name": "功能色/功能色4",
+      "description": "兼容别名 → 基础色/status/caution",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/status/caution",
+      "resolvedValue": "#FFD600",
+      "alias": "基础色/status/caution",
+      "aliasId": "VariableID:730:5623",
+      "codeSyntax": "var(--dh-color-status-caution)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:723:4411",
+      "name": "功能色/功能色5",
+      "description": "兼容别名 → 基础色/status/info",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/status/info",
+      "resolvedValue": "#00A2FF",
+      "alias": "基础色/status/info",
+      "aliasId": "VariableID:730:5624",
+      "codeSyntax": "var(--dh-color-status-info)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:723:4412",
+      "name": "功能色/功能色6",
+      "description": "兼容别名 → 基础色/status/accent",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "基础色/status/accent",
+      "resolvedValue": "#903DA8",
+      "alias": "基础色/status/accent",
+      "aliasId": "VariableID:730:5625",
+      "codeSyntax": "var(--dh-color-status-accent)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:730:5605",
+      "name": "基础色/brand/1",
+      "description": "基础色，来源于「主题色/主题色1」",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "#0057FF",
+      "resolvedValue": "#0057FF",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-primitive-brand-1)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:730:5606",
+      "name": "基础色/brand/2",
+      "description": "基础色，来源于「主题色/主题色2」",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "rgba(0, 87, 255, 0.8)",
+      "resolvedValue": "rgba(0, 87, 255, 0.8)",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-primitive-brand-2)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:730:5607",
+      "name": "基础色/brand/3",
+      "description": "基础色，来源于「主题色/主题色3」",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "rgba(0, 87, 255, 0.4)",
+      "resolvedValue": "rgba(0, 87, 255, 0.4)",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-primitive-brand-3)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:730:5608",
+      "name": "基础色/brand/4",
+      "description": "基础色，来源于「主题色/主题色4」",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "#E5EEFF",
+      "resolvedValue": "#E5EEFF",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-primitive-brand-4)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:730:5609",
+      "name": "基础色/brand/5",
+      "description": "基础色，来源于「主题色/主题色5」",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "rgba(0, 87, 255, 0.05)",
+      "resolvedValue": "rgba(0, 87, 255, 0.05)",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-primitive-brand-5)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:730:5610",
+      "name": "基础色/auxiliary/1",
+      "description": "基础色，来源于「辅助色/辅助色1」",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "#0D1839",
+      "resolvedValue": "#0D1839",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-primitive-auxiliary-1)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:730:5611",
+      "name": "基础色/auxiliary/2",
+      "description": "基础色，来源于「辅助色/辅助色2」",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "#3D4766",
+      "resolvedValue": "#3D4766",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-primitive-auxiliary-2)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:730:5612",
+      "name": "基础色/auxiliary/3",
+      "description": "基础色，来源于「辅助色/辅助色3」",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "#7D8AB2",
+      "resolvedValue": "#7D8AB2",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-primitive-auxiliary-3)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:730:5613",
+      "name": "基础色/gray/1",
+      "description": "基础色，来源于「灰度色/灰度色1」",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "#101114",
+      "resolvedValue": "#101114",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-primitive-gray-1)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:730:5614",
+      "name": "基础色/gray/2",
+      "description": "基础色，来源于「灰度色/灰度色2」",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "#525766",
+      "resolvedValue": "#525766",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-primitive-gray-2)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:730:5615",
+      "name": "基础色/gray/3",
+      "description": "基础色，来源于「灰度色/灰度色3」",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "#797B80",
+      "resolvedValue": "#797B80",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-primitive-gray-3)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:730:5616",
+      "name": "基础色/gray/4",
+      "description": "基础色，来源于「灰度色/灰度色4」",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "#B0B3BD",
+      "resolvedValue": "#B0B3BD",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-primitive-gray-4)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:730:5617",
+      "name": "基础色/gray/5",
+      "description": "基础色，来源于「灰度色/灰度色5」",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "#D9D9D9",
+      "resolvedValue": "#D9D9D9",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-primitive-gray-5)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:730:5618",
+      "name": "基础色/gray/6",
+      "description": "基础色，来源于「灰度色/灰度色6」",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "#EAECF2",
+      "resolvedValue": "#EAECF2",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-primitive-gray-6)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:730:5619",
+      "name": "基础色/gray/7",
+      "description": "基础色，来源于「灰度色/灰度色7」",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "#F1F2F5",
+      "resolvedValue": "#F1F2F5",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-primitive-gray-7)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:730:5620",
+      "name": "基础色/status/success",
+      "description": "基础色，来源于「功能色/功能色1」",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "#52C1B4",
+      "resolvedValue": "#52C1B4",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-primitive-status-success)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:730:5621",
+      "name": "基础色/status/error",
+      "description": "基础色，来源于「功能色/功能色2」",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "#EA5B41",
+      "resolvedValue": "#EA5B41",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-primitive-status-error)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:730:5622",
+      "name": "基础色/status/warning",
+      "description": "基础色，来源于「功能色/功能色3」",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "#FF9900",
+      "resolvedValue": "#FF9900",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-primitive-status-warning)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:730:5623",
+      "name": "基础色/status/caution",
+      "description": "基础色，来源于「功能色/功能色4」",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "#FFD600",
+      "resolvedValue": "#FFD600",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-primitive-status-caution)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:730:5624",
+      "name": "基础色/status/info",
+      "description": "基础色，来源于「功能色/功能色5」",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "#00A2FF",
+      "resolvedValue": "#00A2FF",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-primitive-status-info)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:730:5625",
+      "name": "基础色/status/accent",
+      "description": "基础色，来源于「功能色/功能色6」",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "#903DA8",
+      "resolvedValue": "#903DA8",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-primitive-status-accent)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:730:5626",
+      "name": "基础色/common/white",
+      "description": "基础白色",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "#FFFFFF",
+      "resolvedValue": "#FFFFFF",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-primitive-common-white)"
+    },
+    {
+      "collection": "color 色彩",
+      "collectionId": "VariableCollectionId:723:4390",
+      "mode": "light",
+      "modeId": "723:0",
+      "figmaId": "VariableID:730:5627",
+      "name": "基础色/common/black",
+      "description": "基础黑色",
+      "type": "COLOR",
+      "scopes": [
+        "ALL_FILLS"
+      ],
+      "value": "#000000",
+      "resolvedValue": "#000000",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-primitive-common-black)"
+    },
+    {
+      "collection": "font 字体",
+      "collectionId": "VariableCollectionId:733:5605",
+      "mode": "base",
+      "modeId": "733:0",
+      "figmaId": "VariableID:733:5606",
+      "name": "font/family-primary",
+      "description": "主字体，实际使用 1631 处",
+      "type": "STRING",
+      "scopes": [
+        "FONT_FAMILY"
+      ],
+      "value": "PingFang SC",
+      "resolvedValue": "PingFang SC",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-font-family-primary)"
+    },
+    {
+      "collection": "font 字体",
+      "collectionId": "VariableCollectionId:733:5605",
+      "mode": "base",
+      "modeId": "733:0",
+      "figmaId": "VariableID:733:5607",
+      "name": "font/family-numeric",
+      "description": "数字强调字体，实际使用 37 处",
+      "type": "STRING",
+      "scopes": [
+        "FONT_FAMILY"
+      ],
+      "value": "Source Han Sans CN",
+      "resolvedValue": "Source Han Sans CN",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-font-family-numeric)"
+    },
+    {
+      "collection": "font 字体",
+      "collectionId": "VariableCollectionId:733:5605",
+      "mode": "base",
+      "modeId": "733:0",
+      "figmaId": "VariableID:733:5608",
+      "name": "font-style/regular",
+      "description": "常规字重，实际使用 1223 处",
+      "type": "STRING",
+      "scopes": [
+        "FONT_STYLE"
+      ],
+      "value": "Regular",
+      "resolvedValue": "Regular",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-font-style-regular)"
+    },
+    {
+      "collection": "font 字体",
+      "collectionId": "VariableCollectionId:733:5605",
+      "mode": "base",
+      "modeId": "733:0",
+      "figmaId": "VariableID:733:5609",
+      "name": "font-style/semibold",
+      "description": "强调字重，实际使用 408 处",
+      "type": "STRING",
+      "scopes": [
+        "FONT_STYLE"
+      ],
+      "value": "Semibold",
+      "resolvedValue": "Semibold",
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-font-style-semibold)"
+    },
+    {
+      "collection": "font 字体",
+      "collectionId": "VariableCollectionId:733:5605",
+      "mode": "base",
+      "modeId": "733:0",
+      "figmaId": "VariableID:733:5611",
+      "name": "font-size/text-xs",
+      "description": "实际字号 10px，使用 21 处",
+      "type": "FLOAT",
+      "scopes": [
+        "FONT_SIZE"
+      ],
+      "value": 10,
+      "resolvedValue": 10,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-font-size-text-xs)"
+    },
+    {
+      "collection": "font 字体",
+      "collectionId": "VariableCollectionId:733:5605",
+      "mode": "base",
+      "modeId": "733:0",
+      "figmaId": "VariableID:733:5612",
+      "name": "font-size/text-sm",
+      "description": "实际字号 12px，使用 320 处",
+      "type": "FLOAT",
+      "scopes": [
+        "FONT_SIZE"
+      ],
+      "value": 12,
+      "resolvedValue": 12,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-font-size-text-sm)"
+    },
+    {
+      "collection": "font 字体",
+      "collectionId": "VariableCollectionId:733:5605",
+      "mode": "base",
+      "modeId": "733:0",
+      "figmaId": "VariableID:733:5613",
+      "name": "font-size/text-md",
+      "description": "实际字号 14px，使用 1208 处",
+      "type": "FLOAT",
+      "scopes": [
+        "FONT_SIZE"
+      ],
+      "value": 14,
+      "resolvedValue": 14,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-font-size-text-md)"
+    },
+    {
+      "collection": "font 字体",
+      "collectionId": "VariableCollectionId:733:5605",
+      "mode": "base",
+      "modeId": "733:0",
+      "figmaId": "VariableID:733:5614",
+      "name": "font-size/text-lg",
+      "description": "实际字号 16px，使用 68 处",
+      "type": "FLOAT",
+      "scopes": [
+        "FONT_SIZE"
+      ],
+      "value": 16,
+      "resolvedValue": 16,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-font-size-text-lg)"
+    },
+    {
+      "collection": "font 字体",
+      "collectionId": "VariableCollectionId:733:5605",
+      "mode": "base",
+      "modeId": "733:0",
+      "figmaId": "VariableID:733:5615",
+      "name": "font-size/title-sm",
+      "description": "实际字号 18px，使用 18 处",
+      "type": "FLOAT",
+      "scopes": [
+        "FONT_SIZE"
+      ],
+      "value": 18,
+      "resolvedValue": 18,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-font-size-title-sm)"
+    },
+    {
+      "collection": "font 字体",
+      "collectionId": "VariableCollectionId:733:5605",
+      "mode": "base",
+      "modeId": "733:0",
+      "figmaId": "VariableID:733:5616",
+      "name": "font-size/title-md",
+      "description": "实际字号 24px，使用 19 处",
+      "type": "FLOAT",
+      "scopes": [
+        "FONT_SIZE"
+      ],
+      "value": 24,
+      "resolvedValue": 24,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-font-size-title-md)"
+    },
+    {
+      "collection": "font 字体",
+      "collectionId": "VariableCollectionId:733:5605",
+      "mode": "base",
+      "modeId": "733:0",
+      "figmaId": "VariableID:733:5617",
+      "name": "line-height/text-xs",
+      "description": "实际行高 18px，使用 21 处",
+      "type": "FLOAT",
+      "scopes": [
+        "LINE_HEIGHT"
+      ],
+      "value": 18,
+      "resolvedValue": 18,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-line-height-text-xs)"
+    },
+    {
+      "collection": "font 字体",
+      "collectionId": "VariableCollectionId:733:5605",
+      "mode": "base",
+      "modeId": "733:0",
+      "figmaId": "VariableID:733:5618",
+      "name": "line-height/text-sm",
+      "description": "实际行高 20px，使用 320 处",
+      "type": "FLOAT",
+      "scopes": [
+        "LINE_HEIGHT"
+      ],
+      "value": 20,
+      "resolvedValue": 20,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-line-height-text-sm)"
+    },
+    {
+      "collection": "font 字体",
+      "collectionId": "VariableCollectionId:733:5605",
+      "mode": "base",
+      "modeId": "733:0",
+      "figmaId": "VariableID:733:5619",
+      "name": "line-height/text-md",
+      "description": "实际行高 22px，使用 1111 处",
+      "type": "FLOAT",
+      "scopes": [
+        "LINE_HEIGHT"
+      ],
+      "value": 22,
+      "resolvedValue": 22,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-line-height-text-md)"
+    },
+    {
+      "collection": "font 字体",
+      "collectionId": "VariableCollectionId:733:5605",
+      "mode": "base",
+      "modeId": "733:0",
+      "figmaId": "VariableID:733:5620",
+      "name": "line-height/text-lg",
+      "description": "实际行高 24px，使用 67 处",
+      "type": "FLOAT",
+      "scopes": [
+        "LINE_HEIGHT"
+      ],
+      "value": 24,
+      "resolvedValue": 24,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-line-height-text-lg)"
+    },
+    {
+      "collection": "font 字体",
+      "collectionId": "VariableCollectionId:733:5605",
+      "mode": "base",
+      "modeId": "733:0",
+      "figmaId": "VariableID:733:5621",
+      "name": "line-height/title-sm",
+      "description": "实际行高 26px，使用 18 处",
+      "type": "FLOAT",
+      "scopes": [
+        "LINE_HEIGHT"
+      ],
+      "value": 26,
+      "resolvedValue": 26,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-line-height-title-sm)"
+    },
+    {
+      "collection": "font 字体",
+      "collectionId": "VariableCollectionId:733:5605",
+      "mode": "base",
+      "modeId": "733:0",
+      "figmaId": "VariableID:733:5622",
+      "name": "line-height/title-md",
+      "description": "实际行高 32px，使用 35 处",
+      "type": "FLOAT",
+      "scopes": [
+        "LINE_HEIGHT"
+      ],
+      "value": 32,
+      "resolvedValue": 32,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-line-height-title-md)"
+    },
+    {
+      "collection": "radius 圆角",
+      "collectionId": "VariableCollectionId:733:5623",
+      "mode": "base",
+      "modeId": "733:1",
+      "figmaId": "VariableID:733:5624",
+      "name": "radius/0",
+      "description": "实际圆角 0px，使用 3448 处",
+      "type": "FLOAT",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "value": 0,
+      "resolvedValue": 0,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-radius-0)"
+    },
+    {
+      "collection": "radius 圆角",
+      "collectionId": "VariableCollectionId:733:5623",
+      "mode": "base",
+      "modeId": "733:1",
+      "figmaId": "VariableID:733:5625",
+      "name": "radius/4",
+      "description": "实际圆角 4px，使用 98 处",
+      "type": "FLOAT",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "value": 4,
+      "resolvedValue": 4,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-radius-4)"
+    },
+    {
+      "collection": "radius 圆角",
+      "collectionId": "VariableCollectionId:733:5623",
+      "mode": "base",
+      "modeId": "733:1",
+      "figmaId": "VariableID:733:5627",
+      "name": "radius/6",
+      "description": "实际圆角 6px，使用 333 处",
+      "type": "FLOAT",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "value": 6,
+      "resolvedValue": 6,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-radius-6)"
+    },
+    {
+      "collection": "radius 圆角",
+      "collectionId": "VariableCollectionId:733:5623",
+      "mode": "base",
+      "modeId": "733:1",
+      "figmaId": "VariableID:733:5628",
+      "name": "radius/8",
+      "description": "实际圆角 8px，使用 40 处",
+      "type": "FLOAT",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "value": 8,
+      "resolvedValue": 8,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-radius-8)"
+    },
+    {
+      "collection": "radius 圆角",
+      "collectionId": "VariableCollectionId:733:5623",
+      "mode": "base",
+      "modeId": "733:1",
+      "figmaId": "VariableID:733:5629",
+      "name": "radius/9",
+      "description": "实际圆角 9px，使用 12 处",
+      "type": "FLOAT",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "value": 9,
+      "resolvedValue": 9,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-radius-9)"
+    },
+    {
+      "collection": "radius 圆角",
+      "collectionId": "VariableCollectionId:733:5623",
+      "mode": "base",
+      "modeId": "733:1",
+      "figmaId": "VariableID:733:5630",
+      "name": "radius/10",
+      "description": "实际圆角 10px，使用 313 处",
+      "type": "FLOAT",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "value": 10,
+      "resolvedValue": 10,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-radius-10)"
+    },
+    {
+      "collection": "radius 圆角",
+      "collectionId": "VariableCollectionId:733:5623",
+      "mode": "base",
+      "modeId": "733:1",
+      "figmaId": "VariableID:733:5631",
+      "name": "radius/12",
+      "description": "实际圆角 12px，使用 299 处",
+      "type": "FLOAT",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "value": 12,
+      "resolvedValue": 12,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-radius-12)"
+    },
+    {
+      "collection": "radius 圆角",
+      "collectionId": "VariableCollectionId:733:5623",
+      "mode": "base",
+      "modeId": "733:1",
+      "figmaId": "VariableID:733:5632",
+      "name": "radius/14",
+      "description": "实际圆角 14px，使用 9 处",
+      "type": "FLOAT",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "value": 14,
+      "resolvedValue": 14,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-radius-14)"
+    },
+    {
+      "collection": "radius 圆角",
+      "collectionId": "VariableCollectionId:733:5623",
+      "mode": "base",
+      "modeId": "733:1",
+      "figmaId": "VariableID:733:5633",
+      "name": "radius/15",
+      "description": "实际圆角 15px，使用 38 处",
+      "type": "FLOAT",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "value": 15,
+      "resolvedValue": 15,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-radius-15)"
+    },
+    {
+      "collection": "radius 圆角",
+      "collectionId": "VariableCollectionId:733:5623",
+      "mode": "base",
+      "modeId": "733:1",
+      "figmaId": "VariableID:733:5634",
+      "name": "radius/16",
+      "description": "实际圆角 16px，使用 114 处",
+      "type": "FLOAT",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "value": 16,
+      "resolvedValue": 16,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-radius-16)"
+    },
+    {
+      "collection": "radius 圆角",
+      "collectionId": "VariableCollectionId:733:5623",
+      "mode": "base",
+      "modeId": "733:1",
+      "figmaId": "VariableID:733:5635",
+      "name": "radius/20",
+      "description": "实际圆角 20px，使用 94 处",
+      "type": "FLOAT",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "value": 20,
+      "resolvedValue": 20,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-radius-20)"
+    },
+    {
+      "collection": "radius 圆角",
+      "collectionId": "VariableCollectionId:733:5623",
+      "mode": "base",
+      "modeId": "733:1",
+      "figmaId": "VariableID:733:5636",
+      "name": "radius/24",
+      "description": "实际圆角 24px，使用 46 处",
+      "type": "FLOAT",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "value": 24,
+      "resolvedValue": 24,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-radius-24)"
+    },
+    {
+      "collection": "radius 圆角",
+      "collectionId": "VariableCollectionId:733:5623",
+      "mode": "base",
+      "modeId": "733:1",
+      "figmaId": "VariableID:733:5638",
+      "name": "radius/full",
+      "description": "全圆角，对应现有 100px 等胶囊写法，使用 113 处",
+      "type": "FLOAT",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "value": 9999,
+      "resolvedValue": 9999,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-radius-full)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5640",
+      "name": "size/0",
+      "description": "实际使用的基础尺寸 0px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT",
+        "GAP"
+      ],
+      "value": 0,
+      "resolvedValue": 0,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-size-0)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5641",
+      "name": "size/2",
+      "description": "实际使用的基础尺寸 2px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT",
+        "GAP"
+      ],
+      "value": 2,
+      "resolvedValue": 2,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-size-2)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5642",
+      "name": "size/4",
+      "description": "实际使用的基础尺寸 4px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT",
+        "GAP"
+      ],
+      "value": 4,
+      "resolvedValue": 4,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-size-4)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5643",
+      "name": "size/6",
+      "description": "实际使用的基础尺寸 6px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT",
+        "GAP"
+      ],
+      "value": 6,
+      "resolvedValue": 6,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-size-6)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5644",
+      "name": "size/8",
+      "description": "实际使用的基础尺寸 8px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT",
+        "GAP"
+      ],
+      "value": 8,
+      "resolvedValue": 8,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-size-8)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5645",
+      "name": "size/10",
+      "description": "实际使用的基础尺寸 10px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT",
+        "GAP"
+      ],
+      "value": 10,
+      "resolvedValue": 10,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-size-10)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5646",
+      "name": "size/12",
+      "description": "实际使用的基础尺寸 12px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT",
+        "GAP"
+      ],
+      "value": 12,
+      "resolvedValue": 12,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-size-12)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:1520:3403",
+      "name": "size/14",
+      "description": "",
+      "type": "FLOAT",
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "value": 14,
+      "resolvedValue": 14,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": null
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5648",
+      "name": "size/16",
+      "description": "实际使用的基础尺寸 16px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT",
+        "GAP"
+      ],
+      "value": 16,
+      "resolvedValue": 16,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-size-16)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:1520:3405",
+      "name": "size/18",
+      "description": "",
+      "type": "FLOAT",
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "value": 18,
+      "resolvedValue": 18,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": null
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5650",
+      "name": "size/20",
+      "description": "实际使用的基础尺寸 20px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT",
+        "GAP"
+      ],
+      "value": 20,
+      "resolvedValue": 20,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-size-20)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5651",
+      "name": "size/24",
+      "description": "实际使用的基础尺寸 24px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT",
+        "GAP"
+      ],
+      "value": 24,
+      "resolvedValue": 24,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-size-24)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5652",
+      "name": "size/28",
+      "description": "实际使用的基础尺寸 28px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT",
+        "GAP"
+      ],
+      "value": 28,
+      "resolvedValue": 28,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-size-28)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5653",
+      "name": "size/30",
+      "description": "实际使用的基础尺寸 30px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT",
+        "GAP"
+      ],
+      "value": 30,
+      "resolvedValue": 30,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-size-30)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5654",
+      "name": "size/32",
+      "description": "实际使用的基础尺寸 32px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT",
+        "GAP"
+      ],
+      "value": 32,
+      "resolvedValue": 32,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-size-32)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5655",
+      "name": "size/36",
+      "description": "实际使用的基础尺寸 36px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT",
+        "GAP"
+      ],
+      "value": 36,
+      "resolvedValue": 36,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-size-36)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5657",
+      "name": "size/40",
+      "description": "实际使用的基础尺寸 40px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT",
+        "GAP"
+      ],
+      "value": 40,
+      "resolvedValue": 40,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-size-40)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5659",
+      "name": "size/48",
+      "description": "实际使用的基础尺寸 48px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT",
+        "GAP"
+      ],
+      "value": 48,
+      "resolvedValue": 48,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-size-48)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5660",
+      "name": "size/56",
+      "description": "实际使用的基础尺寸 56px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT",
+        "GAP"
+      ],
+      "value": 56,
+      "resolvedValue": 56,
+      "alias": null,
+      "aliasId": null,
+      "codeSyntax": "var(--dh-size-56)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5661",
+      "name": "space/0",
+      "description": "间距 0px",
+      "type": "FLOAT",
+      "scopes": [
+        "GAP"
+      ],
+      "value": "size/0",
+      "resolvedValue": 0,
+      "alias": "size/0",
+      "aliasId": "VariableID:733:5640",
+      "codeSyntax": "var(--dh-space-0)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5662",
+      "name": "space/2",
+      "description": "间距 2px",
+      "type": "FLOAT",
+      "scopes": [
+        "GAP"
+      ],
+      "value": "size/2",
+      "resolvedValue": 2,
+      "alias": "size/2",
+      "aliasId": "VariableID:733:5641",
+      "codeSyntax": "var(--dh-space-2)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5663",
+      "name": "space/4",
+      "description": "间距 4px",
+      "type": "FLOAT",
+      "scopes": [
+        "GAP"
+      ],
+      "value": "size/4",
+      "resolvedValue": 4,
+      "alias": "size/4",
+      "aliasId": "VariableID:733:5642",
+      "codeSyntax": "var(--dh-space-4)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5664",
+      "name": "space/6",
+      "description": "间距 6px",
+      "type": "FLOAT",
+      "scopes": [
+        "GAP"
+      ],
+      "value": "size/6",
+      "resolvedValue": 6,
+      "alias": "size/6",
+      "aliasId": "VariableID:733:5643",
+      "codeSyntax": "var(--dh-space-6)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5665",
+      "name": "space/8",
+      "description": "间距 8px",
+      "type": "FLOAT",
+      "scopes": [
+        "GAP"
+      ],
+      "value": "size/8",
+      "resolvedValue": 8,
+      "alias": "size/8",
+      "aliasId": "VariableID:733:5644",
+      "codeSyntax": "var(--dh-space-8)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5666",
+      "name": "space/10",
+      "description": "间距 10px",
+      "type": "FLOAT",
+      "scopes": [
+        "GAP"
+      ],
+      "value": "size/10",
+      "resolvedValue": 10,
+      "alias": "size/10",
+      "aliasId": "VariableID:733:5645",
+      "codeSyntax": "var(--dh-space-10)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5667",
+      "name": "space/12",
+      "description": "间距 12px",
+      "type": "FLOAT",
+      "scopes": [
+        "GAP"
+      ],
+      "value": "size/12",
+      "resolvedValue": 12,
+      "alias": "size/12",
+      "aliasId": "VariableID:733:5646",
+      "codeSyntax": "var(--dh-space-12)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5668",
+      "name": "space/16",
+      "description": "间距 16px",
+      "type": "FLOAT",
+      "scopes": [
+        "GAP"
+      ],
+      "value": "size/16",
+      "resolvedValue": 16,
+      "alias": "size/16",
+      "aliasId": "VariableID:733:5648",
+      "codeSyntax": "var(--dh-space-16)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5669",
+      "name": "space/20",
+      "description": "间距 20px",
+      "type": "FLOAT",
+      "scopes": [
+        "GAP"
+      ],
+      "value": "size/20",
+      "resolvedValue": 20,
+      "alias": "size/20",
+      "aliasId": "VariableID:733:5650",
+      "codeSyntax": "var(--dh-space-20)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5670",
+      "name": "space/24",
+      "description": "间距 24px",
+      "type": "FLOAT",
+      "scopes": [
+        "GAP"
+      ],
+      "value": "size/24",
+      "resolvedValue": 24,
+      "alias": "size/24",
+      "aliasId": "VariableID:733:5651",
+      "codeSyntax": "var(--dh-space-24)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5671",
+      "name": "space/32",
+      "description": "间距 32px",
+      "type": "FLOAT",
+      "scopes": [
+        "GAP"
+      ],
+      "value": "size/32",
+      "resolvedValue": 32,
+      "alias": "size/32",
+      "aliasId": "VariableID:733:5654",
+      "codeSyntax": "var(--dh-space-32)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5672",
+      "name": "space/40",
+      "description": "间距 40px",
+      "type": "FLOAT",
+      "scopes": [
+        "GAP"
+      ],
+      "value": "size/40",
+      "resolvedValue": 40,
+      "alias": "size/40",
+      "aliasId": "VariableID:733:5657",
+      "codeSyntax": "var(--dh-space-40)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5673",
+      "name": "space/48",
+      "description": "间距 48px",
+      "type": "FLOAT",
+      "scopes": [
+        "GAP"
+      ],
+      "value": "size/48",
+      "resolvedValue": 48,
+      "alias": "size/48",
+      "aliasId": "VariableID:733:5659",
+      "codeSyntax": "var(--dh-space-48)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5675",
+      "name": "icon/14",
+      "description": "图标尺寸 14px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "value": "size/14",
+      "resolvedValue": 14,
+      "alias": "size/14",
+      "aliasId": "VariableID:1520:3403",
+      "codeSyntax": "var(--dh-icon-14)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5676",
+      "name": "icon/16",
+      "description": "图标尺寸 16px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "value": "size/16",
+      "resolvedValue": 16,
+      "alias": "size/16",
+      "aliasId": "VariableID:733:5648",
+      "codeSyntax": "var(--dh-icon-16)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5677",
+      "name": "icon/18",
+      "description": "图标尺寸 18px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "value": "size/18",
+      "resolvedValue": 18,
+      "alias": "size/18",
+      "aliasId": "VariableID:1520:3405",
+      "codeSyntax": "var(--dh-icon-18)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5678",
+      "name": "icon/20",
+      "description": "图标尺寸 20px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "value": "size/20",
+      "resolvedValue": 20,
+      "alias": "size/20",
+      "aliasId": "VariableID:733:5650",
+      "codeSyntax": "var(--dh-icon-20)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5679",
+      "name": "icon/24",
+      "description": "图标尺寸 24px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "value": "size/24",
+      "resolvedValue": 24,
+      "alias": "size/24",
+      "aliasId": "VariableID:733:5651",
+      "codeSyntax": "var(--dh-icon-24)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5680",
+      "name": "control/28",
+      "description": "控件高度 28px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "value": "size/28",
+      "resolvedValue": 28,
+      "alias": "size/28",
+      "aliasId": "VariableID:733:5652",
+      "codeSyntax": "var(--dh-control-28)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5681",
+      "name": "control/30",
+      "description": "控件高度 30px；选中节点使用",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "value": "size/30",
+      "resolvedValue": 30,
+      "alias": "size/30",
+      "aliasId": "VariableID:733:5653",
+      "codeSyntax": "var(--dh-control-30)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5682",
+      "name": "control/32",
+      "description": "控件高度 32px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "value": "size/32",
+      "resolvedValue": 32,
+      "alias": "size/32",
+      "aliasId": "VariableID:733:5654",
+      "codeSyntax": "var(--dh-control-32)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5683",
+      "name": "control/36",
+      "description": "控件高度 36px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "value": "size/36",
+      "resolvedValue": 36,
+      "alias": "size/36",
+      "aliasId": "VariableID:733:5655",
+      "codeSyntax": "var(--dh-control-36)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5685",
+      "name": "control/40",
+      "description": "控件高度 40px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "value": "size/40",
+      "resolvedValue": 40,
+      "alias": "size/40",
+      "aliasId": "VariableID:733:5657",
+      "codeSyntax": "var(--dh-control-40)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5687",
+      "name": "control/48",
+      "description": "控件高度 48px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "value": "size/48",
+      "resolvedValue": 48,
+      "alias": "size/48",
+      "aliasId": "VariableID:733:5659",
+      "codeSyntax": "var(--dh-control-48)"
+    },
+    {
+      "collection": "size 尺寸",
+      "collectionId": "VariableCollectionId:733:5639",
+      "mode": "base",
+      "modeId": "733:2",
+      "figmaId": "VariableID:733:5688",
+      "name": "control/56",
+      "description": "控件高度 56px",
+      "type": "FLOAT",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "value": "size/56",
+      "resolvedValue": 56,
+      "alias": "size/56",
+      "aliasId": "VariableID:733:5660",
+      "codeSyntax": "var(--dh-control-56)"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+.env
+.env.*
+!.env.example
+*.local
+*.log
+.netlify/
+.vercel/
+交付/
+
+# Keep local reference exports and QA captures out of the public project.
+design-qa.md
+design-qa/*
+!design-qa/workbench/
+design-qa/workbench/*
+!design-qa/workbench/timeline-model.mjs

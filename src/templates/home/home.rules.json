@@ -1,0 +1,215 @@
+{
+  "id": "suke-home",
+  "name": "首页模板",
+  "component": "SuKeHomeTemplate",
+  "importFrom": "src/design-system/index.ts",
+  "shell": "SuKeAppShell",
+  "source": {
+    "fileKey": "siFKnzcTZCANFZz5mgP2Fw",
+    "nodeId": "1531:9616",
+    "contentNode": "1531:9618",
+    "referenceViewport": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "regions": {
+    "create": {
+      "sourceNode": "1531:9619",
+      "items": [
+        "video",
+        "three-d",
+        "interactive"
+      ],
+      "padding": [
+        32,
+        48,
+        0
+      ],
+      "gap": 24,
+      "referenceItemSize": [
+        512,
+        172
+      ],
+      "titleFont": [
+        18,
+        26
+      ],
+      "descriptionFont": [
+        14,
+        22
+      ],
+      "radius": 24,
+      "callback": "onCreate(kind)"
+    },
+    "tasksHeader": {
+      "sourceNode": "1531:9719",
+      "height": 104,
+      "padding": [
+        40,
+        40,
+        16,
+        48
+      ],
+      "title": "近期任务",
+      "tabComponent": "SpecTabs",
+      "tabVariant": "capsule-group-large",
+      "tabGroupSize": [
+        388,
+        48
+      ],
+      "itemWidth": 124,
+      "allComponent": "SpecTextButton",
+      "allCallback": "onShowAll(kind)",
+      "videoIcon": {
+        "sourceNode": "I1531:9722;453:14240;7:213",
+        "slotSize": 20,
+        "glyphSize": [
+          17.9970703125,
+          14.6630859375
+        ],
+        "offset": [
+          1.001953125,
+          2.667969226837158
+        ],
+        "color": "inherit active tab color"
+      }
+    },
+    "courses": {
+      "sourceNode": "1531:9726",
+      "component": "SpecCourseCard",
+      "referenceColumns": 5,
+      "gap": 8,
+      "padding": [
+        0,
+        40
+      ],
+      "referenceCardSize": [
+        313.6,
+        257.4
+      ],
+      "cardPadding": 8,
+      "cardRadius": 20,
+      "coverAspectRatio": "16:9",
+      "coverRadius": 12,
+      "referenceCoverSize": [
+        297.6,
+        167.4
+      ],
+      "titleFont": [
+        14,
+        22
+      ],
+      "dateFont": [
+        12,
+        20
+      ],
+      "callbacks": [
+        "onOpenCourse(course)",
+        "onCourseMore(course)"
+      ],
+      "moreButton": {
+        "sourceNode": "1539:14269",
+        "glyphNode": "I1539:14269;1:13509;1:13010",
+        "buttonSize": 24,
+        "iconSlotSize": 16,
+        "glyphSize": [
+          10,
+          2
+        ],
+        "alignment": "center (3,7)",
+        "top": 16,
+        "right": 16.6
+      }
+    }
+  },
+  "courseStates": {
+    "complete": {
+      "default": "185:10962",
+      "hover": "185:10971"
+    },
+    "processing": {
+      "default": "185:11006",
+      "hover": "185:11021"
+    },
+    "failed": {
+      "default": "185:11037",
+      "hover": "185:11053"
+    },
+    "editing": {
+      "default": "185:11070",
+      "hover": "185:11080"
+    },
+    "saved": {
+      "default": "185:11195",
+      "hover": "185:11205"
+    },
+    "save-failed": {
+      "default": "185:11221",
+      "hover": "185:11231"
+    }
+  },
+  "interaction": {
+    "defaultKind": "video",
+    "controlled": [
+      "activeKind",
+      "onKindChange"
+    ],
+    "uncontrolled": "defaultKind",
+    "tabKeys": [
+      "ArrowLeft",
+      "ArrowRight",
+      "Home",
+      "End"
+    ],
+    "tabAria": "tablist/tab/tabpanel with shared panel association",
+    "cardFocus": "keyboard focus indicator only; must not create selected appearance or retain hover surface after pointer leaves",
+    "more": "24px sibling button, not nested in the main card button",
+    "shellScroll": "content scrolls independently; footer remains fixed in sidebar",
+    "previewCallbacks": "feedback only; actual destinations belong to host",
+    "cardSelection": "none; only pointer enter/leave controls the hover surface"
+  },
+  "responsive": {
+    "referenceContentWidth": 1680,
+    "createMinWidth": 280,
+    "courseMinWidth": 280,
+    "contentWidthAtMost600": {
+      "createPaddingInline": 16,
+      "gridPaddingInline": 8,
+      "tabs": "second row"
+    },
+    "sidebarWidth": 240,
+    "source": "implementation rule; no additional Figma responsive frame supplied",
+    "createCardContentWidthAtMost332": {
+      "artSize": 128,
+      "artTop": 80,
+      "reason": "keep artwork below the description at narrow card widths"
+    }
+  },
+  "assets": "design-qa/home-template/asset-map.json",
+  "tokens": "src/templates/home/homeTokens.ts",
+  "preview": {
+    "docs": "#template-home",
+    "standalone": "#template-home-preview",
+    "embeddedViewport": [
+      1920,
+      1080
+    ]
+  },
+  "scope": {
+    "included": [
+      "homepage",
+      "six course-card states and hover",
+      "classification switching",
+      "preview callbacks",
+      "existing shell reuse"
+    ],
+    "deferred": [
+      "other three page templates",
+      "course creation flows",
+      "business destinations",
+      "backend integration",
+      "PPT and bulk-selection card variants"
+    ]
+  }
+}

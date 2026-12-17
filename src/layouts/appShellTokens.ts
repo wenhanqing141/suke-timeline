@@ -1,0 +1,20 @@
+/** Geometry from Figma 1530:5071. Colors and menu states reuse existing semantic tokens. */
+export const appShellCssVars = {
+  '--suke-shell-sidebar-width': '240px',
+  '--suke-shell-wordmark-width': '78.2px',
+  '--suke-shell-wordmark-height': '18.26px',
+  '--suke-shell-quota-width': '216px',
+  '--suke-shell-quota-height': '72px',
+  '--suke-shell-quota-label-width': '66px',
+  '--suke-shell-quota-font-size': 'var(--suke-font-size-sm)',
+  '--suke-shell-quota-icon-size': 'var(--suke-icon-sm)',
+  '--suke-shell-account-menu-width': '160px',
+  '--suke-shell-account-menu-gap': 'var(--suke-spacing-4)',
+  '--suke-shell-account-active-background': 'var(--suke-color-surface-hover)',
+  '--suke-shell-background': 'var(--suke-color-surface-modal)',
+  '--suke-shell-divider': 'var(--suke-color-border-subtle)',
+  '--suke-shell-menu-text': 'var(--suke-color-text-primary)',
+  '--suke-shell-menu-selected-text': 'var(--suke-color-brand)',
+  '--suke-shell-menu-selected-background': 'var(--suke-color-brand-light)',
+  '--suke-shell-menu-hover-background': 'var(--suke-color-surface-hover)',
+} as const;

@@ -1,0 +1,166 @@
+{
+  "id": "suke-product-shell",
+  "name": "后台页面壳层",
+  "component": "SuKeAppShell",
+  "importFrom": "src/design-system/index.ts",
+  "source": {
+    "fileKey": "siFKnzcTZCANFZz5mgP2Fw",
+    "nodeId": "1530:5071",
+    "referenceViewport": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "regions": {
+    "sidebar": {
+      "widthToken": "--suke-shell-sidebar-width",
+      "referenceWidth": 240,
+      "sourceNode": "1530:5072"
+    },
+    "brand": {
+      "sourceNode": "1530:5073",
+      "paddingTokens": [
+        "--suke-spacing-24",
+        "--suke-spacing-24",
+        "--suke-spacing-8"
+      ]
+    },
+    "navigation": {
+      "sourceNode": "1530:5081",
+      "itemComponent": "SpecMenuItem",
+      "itemHeightToken": "--suke-control-lg",
+      "itemGapToken": "--suke-spacing-2",
+      "overflow": "independent vertical scrolling"
+    },
+    "footer": {
+      "sourceNode": "1530:5086",
+      "placement": "sidebar bottom",
+      "quotaHeightToken": "--suke-shell-quota-height",
+      "accountHeightToken": "--suke-size-56",
+      "gapToken": "--suke-spacing-8",
+      "quota": {
+        "fontSizeToken": "--suke-shell-quota-font-size",
+        "fontSize": 12,
+        "lineHeight": 20,
+        "iconSize": 14,
+        "labelWidth": 66,
+        "sourceNode": "1530:5088"
+      }
+    },
+    "content": {
+      "sourceNode": "1530:5105",
+      "slot": "default",
+      "width": "remaining available width",
+      "overflow": "auto",
+      "padding": "owned by the page template"
+    }
+  },
+  "selection": {
+    "defaultKey": "home",
+    "cardinality": "exactly one",
+    "controlledProp": "activeKey",
+    "initialProp": "defaultActiveKey",
+    "callback": "onNavigate(key)",
+    "selectedTextToken": "--suke-shell-menu-selected-text",
+    "selectedBackgroundToken": "--suke-shell-menu-selected-background",
+    "iconColor": "inherit menu text color",
+    "keyboard": [
+      "Tab",
+      "Shift+Tab",
+      "Enter",
+      "Space"
+    ],
+    "ariaCurrent": "page"
+  },
+  "data": [
+    "items",
+    "accountName",
+    "avatar",
+    "videoQuota",
+    "threeDQuota"
+  ],
+  "extensionPoints": [
+    "default content slot",
+    "footer slot",
+    "onAccountClick callback",
+    "onAccountAction callback"
+  ],
+  "referenceNavigationKeys": [
+    "home",
+    "courses",
+    "benefits",
+    "permissions"
+  ],
+  "responsive": {
+    "sidebar": "retain the reference width; do not invent a collapsed variant",
+    "content": "min-width: 0; fill remaining width",
+    "shortViewport": "scroll navigation while keeping brand and footer visible"
+  },
+  "preview": {
+    "documentationHash": "#template-shell",
+    "standaloneHash": "#template-shell-preview",
+    "content": "empty reference canvas",
+    "navigation": "change selection without generating the destination page"
+  },
+  "notIncluded": [
+    "首页模板",
+    "其他三个页面模板",
+    "未提供的折叠导航变体",
+    "真实路由与后端数据接入",
+    "账号菜单项对应的业务页面与真实账号操作"
+  ],
+  "accountMenu": {
+    "defaultButtonNode": "1530:5104",
+    "hoverComponentNode": "1530:4658",
+    "selectedButtonNode": "1536:14174",
+    "menuNode": "1536:14226",
+    "widthToken": "--suke-shell-account-menu-width",
+    "width": 160,
+    "height": 160,
+    "position": "above trigger, right aligned",
+    "gapToken": "--suke-shell-account-menu-gap",
+    "gap": 4,
+    "triggerState": "gray hover/selected background, right arrow retained",
+    "components": [
+      "SpecDropdownList",
+      "SpecOption"
+    ],
+    "callback": "onAccountAction(action)",
+    "actions": [
+      {
+        "key": "personal-space",
+        "label": "个人空间"
+      },
+      {
+        "key": "switch-organization",
+        "label": "切换单位"
+      },
+      {
+        "key": "manual",
+        "label": "操作手册"
+      },
+      {
+        "key": "logout",
+        "label": "退出登录"
+      }
+    ],
+    "dismiss": [
+      "trigger click",
+      "outside pointer",
+      "window blur",
+      "Escape",
+      "Tab",
+      "action selection"
+    ],
+    "keyboard": [
+      "ArrowDown",
+      "ArrowUp",
+      "Home",
+      "End",
+      "Enter",
+      "Space",
+      "Escape",
+      "Tab"
+    ]
+  }
+}

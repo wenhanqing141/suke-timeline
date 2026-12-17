@@ -1,0 +1,68 @@
+.suke-app-shell__content:has(> .suke-home) { scrollbar-width: none; }
+.suke-home { container: suke-home / inline-size; min-height: 100%; min-width: 0; color: var(--suke-color-text-primary); }
+.suke-home__create { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--suke-home-create-min-width)), 1fr)); gap: var(--suke-spacing-24); padding: var(--suke-spacing-32) var(--suke-spacing-48) 0; }
+.suke-home-create { container: suke-home-create / inline-size; position: relative; display: block; min-width: 0; height: var(--suke-home-create-height); overflow: hidden; padding: var(--suke-spacing-24); border: 0; border-radius: var(--suke-radius-24); background-color: var(--suke-color-surface); background-size: 100% 100%; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.suke-home-create__content { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: flex-start; gap: var(--suke-spacing-40); width: 100%; }
+.suke-home-create__text { display: flex; flex-direction: column; gap: var(--suke-spacing-4); width: 100%; min-width: 0; }
+.suke-home-create__heading { display: flex; align-items: center; gap: var(--suke-spacing-8); height: var(--suke-home-create-title-line-height); min-width: 0; }
+.suke-home-create__heading strong { overflow: hidden; font-size: var(--suke-home-create-title-size); line-height: var(--suke-home-create-title-line-height); font-weight: var(--suke-font-weight-semibold); text-overflow: ellipsis; white-space: nowrap; }
+.suke-home-create__description { display: block; overflow: hidden; color: var(--suke-color-text-tertiary); font-size: var(--suke-font-size-md); line-height: var(--suke-line-height-md); text-overflow: ellipsis; white-space: nowrap; }
+.suke-home-create__beta { flex: none; padding: 0 var(--suke-spacing-8); border-radius: var(--suke-radius-16); background: var(--suke-color-focus-soft); color: var(--suke-color-brand); font-size: var(--suke-font-size-sm); line-height: var(--suke-line-height-sm); font-weight: var(--suke-font-weight-semibold); }
+.suke-home-create__arrow { display: grid; place-items: center; flex: none; width: var(--suke-size-32); height: var(--suke-size-32); border-radius: var(--suke-radius-full); background: var(--suke-color-dark); }
+.suke-home-create__arrow img { display: block; }
+.suke-home-create__art { position: absolute; right: var(--suke-home-create-art-right); width: var(--suke-home-create-art-size); height: var(--suke-home-create-art-size); pointer-events: none; object-fit: contain; }
+.suke-home-create--video .suke-home-create__art { top: var(--suke-home-create-video-art-top); }
+.suke-home-create--three-d .suke-home-create__art { top: var(--suke-home-create-three-d-art-top); }
+.suke-home-create--interactive .suke-home-create__art { top: var(--suke-home-create-interactive-art-top); }
+.suke-home__tasks-header { display: flex; align-items: center; justify-content: space-between; gap: var(--suke-spacing-16); padding: var(--suke-spacing-40) var(--suke-spacing-40) var(--suke-spacing-16) var(--suke-spacing-48); }
+.suke-home__tasks-header h2 { flex: none; width: var(--suke-home-section-label-width); margin: 0; font-size: var(--suke-font-size-lg); line-height: var(--suke-line-height-lg); font-weight: var(--suke-font-weight-semibold); }
+.suke-home__tabs { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+.suke-home__tabs .spec-tabs__item { flex: 0 0 var(--suke-home-tab-width); }
+.suke-home__tabs .spec-tabs__item:focus-visible { outline-offset: calc(0px - var(--suke-size-2)); }
+.suke-home__tab-icon { display: block; width: var(--suke-size-20); height: var(--suke-size-20); background: currentColor; mask-position: center; mask-size: contain; mask-repeat: no-repeat; }
+.suke-home__tab-icon--video { position: relative; left: var(--suke-home-video-glyph-left); top: var(--suke-home-video-glyph-top); width: var(--suke-home-video-glyph-width); height: var(--suke-home-video-glyph-height); }
+.suke-home__all { flex: none; flex-direction: row-reverse; gap: var(--suke-spacing-4); width: var(--suke-home-section-label-width); min-width: var(--suke-home-section-label-width); padding: var(--suke-spacing-4) var(--suke-spacing-8); }
+.suke-home__all-icon { position: relative; flex: none; width: var(--suke-size-18); height: var(--suke-size-18); }
+.suke-home__all-icon img { position: absolute; display: block; left: var(--suke-home-all-glyph-left); top: var(--suke-home-all-glyph-top); }
+.suke-home__course-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--suke-home-card-min-width)), 1fr)); gap: var(--suke-spacing-8); padding: 0 var(--suke-spacing-40); }
+.spec-course-card { position: relative; min-width: 0; padding: var(--suke-spacing-8); border-radius: var(--suke-radius-20); }
+.spec-course-card.is-hover { background: var(--suke-color-surface); box-shadow: inset 0 0 0 var(--suke-border-width) var(--suke-color-border), var(--suke-shadow-level2); }
+.spec-course-card__main { display: flex; flex-direction: column; gap: var(--suke-spacing-8); width: 100%; min-width: 0; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.spec-course-card__main:focus-visible { outline: 0; }
+.spec-course-card__cover { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border-radius: var(--suke-radius-12); background: var(--suke-color-border); }
+.spec-course-card__cover::after { position: absolute; inset: 0; border: var(--suke-border-width) solid var(--suke-color-border-subtle); border-radius: inherit; pointer-events: none; content: ''; }
+.spec-course-card__image { display: block; width: 100%; height: 100%; object-fit: cover; }
+.spec-course-card__id { position: absolute; bottom: var(--suke-spacing-8); left: var(--suke-spacing-8); padding: var(--suke-spacing-2) var(--suke-spacing-8); border-radius: var(--suke-radius-4); background: var(--suke-course-id-background); color: var(--suke-color-white); font-size: var(--suke-font-size-sm); line-height: var(--suke-line-height-sm); white-space: nowrap; }
+.spec-course-card__status { position: absolute; top: var(--suke-spacing-8); left: var(--suke-spacing-8); padding-inline: var(--suke-spacing-8); border-radius: var(--suke-radius-4); }
+.spec-course-card__status.is-saved { color: var(--suke-course-saved-text); background: var(--suke-course-saved-background); }
+.spec-course-card__details { display: flex; flex-direction: column; gap: var(--suke-spacing-4); width: 100%; min-width: 0; }
+.spec-course-card__title { display: block; overflow: hidden; font-size: var(--suke-font-size-md); line-height: var(--suke-line-height-md); font-weight: var(--suke-font-weight-semibold); text-overflow: ellipsis; white-space: nowrap; }
+.spec-course-card__dates { display: flex; flex-direction: column; color: var(--suke-color-text-tertiary); font-size: var(--suke-font-size-sm); line-height: var(--suke-line-height-sm); }
+.spec-course-card__dates > span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.spec-course-card__mask { position: absolute; inset: 0; display: grid; place-items: center; border-radius: inherit; background: var(--suke-course-mask); backdrop-filter: blur(var(--suke-course-mask-blur)); }
+.spec-course-card__failure { display: flex; flex-direction: column; align-items: center; gap: var(--suke-spacing-12); max-width: 100%; }
+.spec-course-card__failure > img { display: block; width: var(--suke-size-32); height: var(--suke-size-32); }
+.spec-course-card__failure > span { display: flex; flex-direction: column; align-items: center; gap: var(--suke-spacing-4); max-width: 100%; }
+.spec-course-card__failure strong { color: var(--suke-color-error); font-size: var(--suke-font-size-lg); line-height: var(--suke-line-height-lg); font-weight: var(--suke-font-weight-semibold); white-space: nowrap; }
+.spec-course-card__failure > span > span { overflow: hidden; max-width: 100%; color: var(--suke-course-failure-description); font-size: var(--suke-font-size-sm); line-height: var(--suke-line-height-sm); text-overflow: ellipsis; white-space: nowrap; }
+.spec-course-card__progress { display: flex; flex-direction: column; gap: var(--suke-spacing-4); width: min(var(--suke-course-progress-width), calc(100% - 2 * var(--suke-spacing-24))); }
+.spec-course-card__progress > span:first-child { display: flex; justify-content: space-between; gap: var(--suke-spacing-4); color: var(--suke-color-white); font-size: var(--suke-font-size-md); line-height: var(--suke-line-height-md); }
+.spec-course-card__progress strong { min-width: 0; overflow: hidden; font-weight: var(--suke-font-weight-semibold); text-overflow: ellipsis; white-space: nowrap; }
+.spec-course-card__progress-track { display: block; overflow: hidden; border-radius: var(--suke-radius-full); background: var(--suke-course-progress-track); }
+.spec-course-card__progress-track > span { display: block; width: var(--course-progress); height: var(--suke-size-6); border-radius: inherit; background: var(--suke-color-white); }
+.spec-course-card__more { position: absolute; top: var(--suke-course-more-top); right: var(--suke-course-more-right); background: var(--suke-color-white); box-shadow: var(--suke-shadow-control); opacity: 0; pointer-events: none; }
+.spec-course-card.is-hover .spec-course-card__more,
+.spec-course-card:has(.spec-course-card__main:focus-visible) .spec-course-card__more,
+.spec-course-card__more:focus-visible { opacity: 1; pointer-events: auto; }
+.spec-course-card__more img { display: block; }
+.suke-home-preview-notice { position: fixed; z-index: 50; top: var(--suke-spacing-24); left: 50%; max-width: calc(100% - 2 * var(--suke-spacing-16)); transform: translateX(-50%); }
+@container suke-home-create (max-width: 332px) {
+  .suke-home-create .suke-home-create__art { top: var(--suke-home-create-compact-art-top); width: var(--suke-home-create-compact-art-size); height: var(--suke-home-create-compact-art-size); }
+}
+@container suke-home (max-width: 600px) {
+  .suke-home__create { gap: var(--suke-spacing-16); padding: var(--suke-spacing-16) var(--suke-spacing-16) 0; }
+  .suke-home__tasks-header { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--suke-spacing-16); padding: var(--suke-spacing-24) var(--suke-spacing-16) var(--suke-spacing-16); }
+  .suke-home__tabs { grid-row: 2; grid-column: 1 / -1; justify-self: start; }
+  .suke-home__all { grid-column: 2; grid-row: 1; }
+  .suke-home__course-grid { padding-inline: var(--suke-spacing-8); }
+}

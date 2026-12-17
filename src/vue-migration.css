@@ -1,0 +1,12 @@
+/* Element Plus and the Figma components share the project token source. */
+:root {
+  --el-color-primary: var(--suke-color-brand);
+  --el-color-primary-light-3: var(--suke-color-brand-hover);
+  --el-color-primary-light-9: var(--suke-color-brand-light);
+  --el-border-radius-base: var(--suke-radius-control);
+  --el-font-family: var(--suke-font-family);
+}
+.el-button { border-radius: var(--suke-radius-control); font-weight: 400; }
+.el-input__wrapper, .el-select__wrapper { border-radius: var(--suke-radius-control); box-shadow: 0 0 0 1px var(--suke-color-border) inset; }
+.el-input__wrapper.is-focus, .el-select__wrapper.is-focused { box-shadow: 0 0 0 1px var(--suke-color-brand) inset, 0 0 0 3px var(--suke-color-focus-soft); }
+.el-dialog { border-radius: var(--suke-radius-panel); }

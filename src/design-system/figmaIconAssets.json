@@ -1,0 +1,970 @@
+{
+  "source": {
+    "fileKey": "siFKnzcTZCANFZz5mgP2Fw",
+    "pageId": "798:1948",
+    "playbackIconsReadAt": "2026-12-17",
+    "readAt": "2026-11-05"
+  },
+  "icons": {
+    "1:13015": {
+      "src": "/figma-assets/icons/1-13015.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13019": {
+      "src": "/figma-assets/icons/1-13019.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13023": {
+      "src": "/figma-assets/icons/1-13023.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13030": {
+      "src": "/figma-assets/icons/1-13030.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13036": {
+      "src": "/figma-assets/icons/1-13036.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13039": {
+      "src": "/figma-assets/icons/1-13039.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13043": {
+      "src": "/figma-assets/icons/1-13043.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13049": {
+      "src": "/figma-assets/icons/1-13049.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13053": {
+      "src": "/figma-assets/icons/1-13053.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13057": {
+      "src": "/figma-assets/icons/1-13057.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13061": {
+      "src": "/figma-assets/icons/1-13061.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13064": {
+      "src": "/figma-assets/icons/1-13064.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13088": {
+      "src": "/figma-assets/icons/1-13088.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13090": {
+      "src": "/figma-assets/icons/1-13090.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13189": {
+      "src": "/figma-assets/icons/1-13189.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13307": {
+      "src": "/figma-assets/icons/1-13307.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13309": {
+      "src": "/figma-assets/icons/1-13309.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13552": {
+      "src": "/figma-assets/icons/1-13552.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13555": {
+      "src": "/figma-assets/icons/1-13555.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13603": {
+      "src": "/figma-assets/icons/1-13603.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13607": {
+      "src": "/figma-assets/icons/1-13607.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13764": {
+      "src": "/figma-assets/icons/1-13764.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13789": {
+      "src": "/figma-assets/icons/1-13789.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13792": {
+      "src": "/figma-assets/icons/1-13792.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1482:437": {
+      "src": "/figma-assets/icons/1482-437.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13797": {
+      "src": "/figma-assets/icons/1-13797.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13802": {
+      "src": "/figma-assets/icons/1-13802.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13805": {
+      "src": "/figma-assets/icons/1-13805.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13807": {
+      "src": "/figma-assets/icons/1-13807.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13811": {
+      "src": "/figma-assets/icons/1-13811.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13954": {
+      "src": "/figma-assets/icons/1-13954.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13958": {
+      "src": "/figma-assets/icons/1-13958.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13965": {
+      "src": "/figma-assets/icons/1-13965.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13978": {
+      "src": "/figma-assets/icons/1-13978.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:13989": {
+      "src": "/figma-assets/icons/1-13989.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14000": {
+      "src": "/figma-assets/icons/1-14000.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14003": {
+      "src": "/figma-assets/icons/1-14003.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14007": {
+      "src": "/figma-assets/icons/1-14007.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14010": {
+      "src": "/figma-assets/icons/1-14010.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14014": {
+      "src": "/figma-assets/icons/1-14014.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14019": {
+      "src": "/figma-assets/icons/1-14019.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14024": {
+      "src": "/figma-assets/icons/1-14024.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14027": {
+      "src": "/figma-assets/icons/1-14027.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14030": {
+      "src": "/figma-assets/icons/1-14030.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14034": {
+      "src": "/figma-assets/icons/1-14034.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14040": {
+      "src": "/figma-assets/icons/1-14040.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14044": {
+      "src": "/figma-assets/icons/1-14044.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14050": {
+      "src": "/figma-assets/icons/1-14050.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14053": {
+      "src": "/figma-assets/icons/1-14053.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14057": {
+      "src": "/figma-assets/icons/1-14057.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14060": {
+      "src": "/figma-assets/icons/1-14060.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14062": {
+      "src": "/figma-assets/icons/1-14062.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14239": {
+      "src": "/figma-assets/icons/1-14239.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14244": {
+      "src": "/figma-assets/icons/1-14244.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14248": {
+      "src": "/figma-assets/icons/1-14248.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14251": {
+      "src": "/figma-assets/icons/1-14251.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14255": {
+      "src": "/figma-assets/icons/1-14255.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14260": {
+      "src": "/figma-assets/icons/1-14260.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14265": {
+      "src": "/figma-assets/icons/1-14265.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14270": {
+      "src": "/figma-assets/icons/1-14270.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14274": {
+      "src": "/figma-assets/icons/1-14274.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14278": {
+      "src": "/figma-assets/icons/1-14278.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14285": {
+      "src": "/figma-assets/icons/1-14285.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14294": {
+      "src": "/figma-assets/icons/1-14294.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14297": {
+      "src": "/figma-assets/icons/1-14297.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14305": {
+      "src": "/figma-assets/icons/1-14305.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14312": {
+      "src": "/figma-assets/icons/1-14312.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14320": {
+      "src": "/figma-assets/icons/1-14320.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14324": {
+      "src": "/figma-assets/icons/1-14324.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14329": {
+      "src": "/figma-assets/icons/1-14329.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14333": {
+      "src": "/figma-assets/icons/1-14333.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14338": {
+      "src": "/figma-assets/icons/1-14338.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14343": {
+      "src": "/figma-assets/icons/1-14343.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14352": {
+      "src": "/figma-assets/icons/1-14352.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14360": {
+      "src": "/figma-assets/icons/1-14360.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14366": {
+      "src": "/figma-assets/icons/1-14366.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14370": {
+      "src": "/figma-assets/icons/1-14370.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14377": {
+      "src": "/figma-assets/icons/1-14377.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14380": {
+      "src": "/figma-assets/icons/1-14380.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14383": {
+      "src": "/figma-assets/icons/1-14383.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14386": {
+      "src": "/figma-assets/icons/1-14386.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14390": {
+      "src": "/figma-assets/icons/1-14390.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14393": {
+      "src": "/figma-assets/icons/1-14393.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14397": {
+      "src": "/figma-assets/icons/1-14397.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14401": {
+      "src": "/figma-assets/icons/1-14401.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14405": {
+      "src": "/figma-assets/icons/1-14405.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14408": {
+      "src": "/figma-assets/icons/1-14408.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14413": {
+      "src": "/figma-assets/icons/1-14413.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14495": {
+      "src": "/figma-assets/icons/1-14495.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14499": {
+      "src": "/figma-assets/icons/1-14499.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14503": {
+      "src": "/figma-assets/icons/1-14503.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14505": {
+      "src": "/figma-assets/icons/1-14505.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14510": {
+      "src": "/figma-assets/icons/1-14510.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14514": {
+      "src": "/figma-assets/icons/1-14514.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14517": {
+      "src": "/figma-assets/icons/1-14517.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14520": {
+      "src": "/figma-assets/icons/1-14520.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14960": {
+      "src": "/figma-assets/icons/1-14960.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14965": {
+      "src": "/figma-assets/icons/1-14965.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14971": {
+      "src": "/figma-assets/icons/1-14971.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14974": {
+      "src": "/figma-assets/icons/1-14974.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14978": {
+      "src": "/figma-assets/icons/1-14978.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14997": {
+      "src": "/figma-assets/icons/1-14997.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:15011": {
+      "src": "/figma-assets/icons/1-15011.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:15024": {
+      "src": "/figma-assets/icons/1-15024.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:15156": {
+      "src": "/figma-assets/icons/1-15156.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:15159": {
+      "src": "/figma-assets/icons/1-15159.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:15165": {
+      "src": "/figma-assets/icons/1-15165.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:15169": {
+      "src": "/figma-assets/icons/1-15169.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:15174": {
+      "src": "/figma-assets/icons/1-15174.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:15179": {
+      "src": "/figma-assets/icons/1-15179.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:15196": {
+      "src": "/figma-assets/icons/1-15196.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:15199": {
+      "src": "/figma-assets/icons/1-15199.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:15202": {
+      "src": "/figma-assets/icons/1-15202.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:15208": {
+      "src": "/figma-assets/icons/1-15208.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:15215": {
+      "src": "/figma-assets/icons/1-15215.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:15220": {
+      "src": "/figma-assets/icons/1-15220.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:15223": {
+      "src": "/figma-assets/icons/1-15223.svg",
+      "width": 24,
+      "height": 24
+    },
+    "771:1572": {
+      "src": "/figma-assets/icons/771-1572.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1453:7175": {
+      "src": "/figma-assets/icons/1453-7175.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1453:7174": {
+      "src": "/figma-assets/icons/1453-7174.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:15260": {
+      "src": "/figma-assets/icons/1-15260.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:15264": {
+      "src": "/figma-assets/icons/1-15264.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:15269": {
+      "src": "/figma-assets/icons/1-15269.svg",
+      "width": 24,
+      "height": 24
+    },
+    "5:4175": {
+      "src": "/figma-assets/icons/5-4175.svg",
+      "width": 24,
+      "height": 24
+    },
+    "29:4089": {
+      "src": "/figma-assets/icons/29-4089.svg",
+      "width": 24,
+      "height": 24
+    },
+    "29:4093": {
+      "src": "/figma-assets/icons/29-4093.svg",
+      "width": 24,
+      "height": 24
+    },
+    "29:4097": {
+      "src": "/figma-assets/icons/29-4097.svg",
+      "width": 24,
+      "height": 24
+    },
+    "36:4086": {
+      "src": "/figma-assets/icons/36-4086.svg",
+      "width": 24,
+      "height": 24
+    },
+    "91:4198": {
+      "src": "/figma-assets/icons/91-4198.svg",
+      "width": 24,
+      "height": 24
+    },
+    "93:4105": {
+      "src": "/figma-assets/icons/93-4105.svg",
+      "width": 24,
+      "height": 24
+    },
+    "93:4104": {
+      "src": "/figma-assets/icons/93-4104.svg",
+      "width": 24,
+      "height": 24
+    },
+    "97:4098": {
+      "src": "/figma-assets/icons/97-4098.svg",
+      "width": 24,
+      "height": 24
+    },
+    "99:4620": {
+      "src": "/figma-assets/icons/99-4620.svg",
+      "width": 24,
+      "height": 24
+    },
+    "102:4166": {
+      "src": "/figma-assets/icons/102-4166.svg",
+      "width": 24,
+      "height": 24
+    },
+    "103:4147": {
+      "src": "/figma-assets/icons/103-4147.svg",
+      "width": 24,
+      "height": 24
+    },
+    "116:4155": {
+      "src": "/figma-assets/icons/116-4155.svg",
+      "width": 24,
+      "height": 24
+    },
+    "122:4161": {
+      "src": "/figma-assets/icons/122-4161.svg",
+      "width": 24,
+      "height": 24
+    },
+    "123:4184": {
+      "src": "/figma-assets/icons/123-4184.svg",
+      "width": 24,
+      "height": 24
+    },
+    "128:4223": {
+      "src": "/figma-assets/icons/128-4223.svg",
+      "width": 24,
+      "height": 24
+    },
+    "131:4247": {
+      "src": "/figma-assets/icons/131-4247.svg",
+      "width": 24,
+      "height": 24
+    },
+    "145:4158": {
+      "src": "/figma-assets/icons/145-4158.svg",
+      "width": 24,
+      "height": 24
+    },
+    "150:4163": {
+      "src": "/figma-assets/icons/150-4163.svg",
+      "width": 24,
+      "height": 24
+    },
+    "155:4158": {
+      "src": "/figma-assets/icons/155-4158.svg",
+      "width": 24,
+      "height": 24
+    },
+    "191:1333": {
+      "src": "/figma-assets/icons/191-1333.svg",
+      "width": 24,
+      "height": 24
+    },
+    "191:1338": {
+      "src": "/figma-assets/icons/191-1338.svg",
+      "width": 24,
+      "height": 24
+    },
+    "191:1347": {
+      "src": "/figma-assets/icons/191-1347.svg",
+      "width": 24,
+      "height": 24
+    },
+    "191:1380": {
+      "src": "/figma-assets/icons/191-1380.svg",
+      "width": 24,
+      "height": 24
+    },
+    "191:1381": {
+      "src": "/figma-assets/icons/191-1381.svg",
+      "width": 24,
+      "height": 24
+    },
+    "198:3016": {
+      "src": "/figma-assets/icons/198-3016.svg",
+      "width": 24,
+      "height": 24
+    },
+    "198:3017": {
+      "src": "/figma-assets/icons/198-3017.svg",
+      "width": 24,
+      "height": 24
+    },
+    "228:1560": {
+      "src": "/figma-assets/icons/228-1560.svg",
+      "width": 24,
+      "height": 24
+    },
+    "237:2795": {
+      "src": "/figma-assets/icons/237-2795.svg",
+      "width": 24,
+      "height": 24
+    },
+    "245:4400": {
+      "src": "/figma-assets/icons/245-4400.svg",
+      "width": 24,
+      "height": 24
+    },
+    "262:5795": {
+      "src": "/figma-assets/icons/262-5795.svg",
+      "width": 24,
+      "height": 24
+    },
+    "265:2795": {
+      "src": "/figma-assets/icons/265-2795.svg",
+      "width": 24,
+      "height": 24
+    },
+    "266:2805": {
+      "src": "/figma-assets/icons/266-2805.svg",
+      "width": 24,
+      "height": 24
+    },
+    "273:4485": {
+      "src": "/figma-assets/icons/273-4485.svg",
+      "width": 24,
+      "height": 24
+    },
+    "828:60": {
+      "src": "/figma-assets/icons/828-60.svg",
+      "width": 24,
+      "height": 24
+    },
+    "185:10878": {
+      "src": "/figma-assets/icons/185-10878.svg",
+      "width": 24,
+      "height": 24
+    },
+    "185:10880": {
+      "src": "/figma-assets/icons/185-10880.svg",
+      "width": 24,
+      "height": 24
+    },
+    "710:4469": {
+      "src": "/figma-assets/icons/710-4469.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:15229": {
+      "src": "/figma-assets/icons/1-15229.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14290": {
+      "src": "/figma-assets/icons/1-14290.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14982": {
+      "src": "/figma-assets/icons/1-14982.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14988": {
+      "src": "/figma-assets/icons/1-14988.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14992": {
+      "src": "/figma-assets/icons/1-14992.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:15233": {
+      "src": "/figma-assets/icons/1-15233.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:15240": {
+      "src": "/figma-assets/icons/1-15240.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:15244": {
+      "src": "/figma-assets/icons/1-15244.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:15248": {
+      "src": "/figma-assets/icons/1-15248.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:15255": {
+      "src": "/figma-assets/icons/1-15255.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14475": {
+      "src": "/figma-assets/icons/1-14475.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1:14479": {
+      "src": "/figma-assets/icons/1-14479.svg",
+      "width": 24,
+      "height": 24
+    },
+    "1512:3195": {
+      "src": "/figma-assets/icons/1512-3195.svg",
+      "width": 56,
+      "height": 56
+    },
+    "1:15145": {
+      "src": "/figma-assets/icons/1-15145.svg",
+      "width": 56,
+      "height": 56
+    },
+    "1:13975": {
+      "src": "/figma-assets/icons/1-13975.svg",
+      "width": 56,
+      "height": 56
+    },
+    "1:14485": {
+      "src": "/figma-assets/icons/1-14485.svg",
+      "width": 56,
+      "height": 56
+    },
+    "1:15014": {
+      "src": "/figma-assets/icons/1-15014.svg",
+      "width": 56,
+      "height": 56
+    },
+    "1:13768": {
+      "src": "/figma-assets/icons/1-13768.svg",
+      "width": 56,
+      "height": 56
+    },
+    "1512:3196": {
+      "src": "/figma-assets/icons/1512-3196.svg",
+      "width": 56,
+      "height": 56
+    },
+    "1:13778": {
+      "src": "/figma-assets/icons/1-13778.svg",
+      "width": 56,
+      "height": 56
+    },
+    "1:13003": {
+      "src": "/figma-assets/icons/1-13003.svg",
+      "width": 20,
+      "height": 20
+    },
+    "1:13006": {
+      "src": "/figma-assets/icons/1-13006.svg",
+      "width": 18,
+      "height": 18
+    },
+    "1:13009": {
+      "src": "/figma-assets/icons/1-13009.svg",
+      "width": 16,
+      "height": 16
+    },
+    "1:13012": {
+      "src": "/figma-assets/icons/1-13012.svg",
+      "width": 14,
+      "height": 14
+    },
+    "1:15187": {
+      "src": "/figma-assets/icons/1-15187.png",
+      "width": 56,
+      "height": 56
+    },
+    "1:15189": {
+      "src": "/figma-assets/icons/1-15189.png",
+      "width": 56,
+      "height": 56
+    },
+    "1:15191": {
+      "src": "/figma-assets/icons/1-15191.png",
+      "width": 56,
+      "height": 56
+    },
+    "1:15192": {
+      "src": "/figma-assets/icons/1-15192.png",
+      "width": 56,
+      "height": 56
+    },
+    "1:15194": {
+      "src": "/figma-assets/icons/1-15194.png",
+      "width": 56,
+      "height": 56
+    },
+    "1:15183": {
+      "src": "/figma-assets/icons/1-15183.png",
+      "width": 56,
+      "height": 56
+    },
+    "1:15185": {
+      "src": "/figma-assets/icons/1-15185.png",
+      "width": 56,
+      "height": 56
+    }
+  }
+}
