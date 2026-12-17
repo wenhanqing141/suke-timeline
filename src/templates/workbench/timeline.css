@@ -5,6 +5,7 @@
   --tl-line: var(--suke-color-border-subtle);
   --tl-soft: var(--suke-color-surface-hover);
   --tl-blue: var(--suke-color-brand-light);
+  --tl-active-stroke: 1.5px;
 }
 .suke-wb .i-icon {
   display: inline-flex;
@@ -421,13 +422,14 @@
 .tl-clip.is-moving {
   cursor: grabbing;
 }
-.tl-clip:not([data-clip='transition']):hover,
+.tl-clip:not([data-clip='transition'], [aria-pressed='true']):hover,
 .tl-clip:focus-visible,
 .is-related .tl-clip {
   box-shadow: inset 0 0 0 1px var(--tl-brand);
 }
 .is-selected .tl-clip {
-  box-shadow: inset 0 0 0 2px var(--tl-brand);
+  box-shadow: inset 0 0 0 var(--tl-active-stroke) var(--tl-brand);
+  outline-color: transparent;
   background: var(--tl-blue);
   color: color-mix(in srgb, var(--tl-brand) 72%, var(--tl-ink));
   font-weight: var(--suke-font-weight-semibold);
@@ -581,8 +583,9 @@
 }
 .tl-line:before {
   content: '';
-  width: 2px;
-  background: var(--tl-ink);
+  /* Paint the stroke inside a whole-pixel box so dragging cannot round it to 1px or 2px. */
+  width: var(--suke-size-2);
+  box-shadow: inset var(--tl-active-stroke) 0 var(--tl-ink);
 }
 .tl-script {
   display: flex;
