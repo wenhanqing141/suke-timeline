@@ -436,15 +436,18 @@
 .tl-clip.is-moving {
   cursor: grabbing;
 }
+.tl-clip:not([data-clip='transition']):hover,
+.tl-clip[aria-pressed='true'] {
+  --clip-edge: var(--tl-ink);
+  outline-color: transparent;
+}
 .tl-clip:not([data-clip='transition'], [aria-pressed='true']):hover,
 .tl-clip:focus-visible,
 .is-related .tl-clip {
   box-shadow: inset 0 0 0 1px var(--clip-edge);
 }
 .tl-clip[aria-pressed='true'] {
-  --clip-edge: var(--tl-ink);
   box-shadow: inset 0 0 0 var(--tl-active-stroke) var(--clip-edge);
-  outline-color: transparent;
   font-weight: var(--suke-font-weight-semibold);
 }
 .tl-trim {
