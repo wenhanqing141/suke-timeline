@@ -134,20 +134,16 @@
   line-height: var(--suke-line-height-md);
 }
 .tl-state {
-  --state-color: color-mix(in srgb, var(--suke-color-warning) 55%, var(--dh-primitive-status-caution));
   min-width: 0;
   flex-shrink: 1;
   gap: var(--suke-spacing-4);
-  color: color-mix(in srgb, var(--state-color) 59%, var(--dh-primitive-common-black));
+  color: var(--suke-color-warning);
   font-size: var(--suke-font-size-md);
   line-height: var(--suke-line-height-md);
   font-weight: var(--suke-font-weight-regular);
 }
 .tl-state.is-ready {
-  --state-color: color-mix(in oklch, var(--suke-color-success) 70%, var(--dh-primitive-status-caution));
-}
-.tl-state .tl-glyph {
-  color: var(--state-color);
+  color: var(--suke-color-success);
 }
 .tl-state .suke-wb__line {
   flex: none;
