@@ -5,14 +5,14 @@ import { suKeDesignVariableGroups, type DesignVariable } from '../design-system/
 import './design-variables.css';
 
 const categories = [
-  { key: 'color', label: '颜色', english: 'Color', groups: ['primary', 'success', 'warning', 'error', 'link', 'data', 'text-color', 'background-color', 'border-color', 'fill-color'], description: '通过语义区分品牌、功能与中性色，为不同场景选择合适的颜色。' },
+  { key: 'color', label: '颜色', english: 'Color', groups: ['primary', 'success', 'warning', 'error', 'data', 'text-color', 'background-color', 'border-color', 'fill-color'], description: '通过语义区分品牌、功能与中性色，为不同场景选择合适的颜色。' },
   { key: 'font', label: '字体', english: 'Typography', groups: ['font-family', 'font-weight', 'font-size', 'line-height'], description: '统一字体、字重、字号与行高，建立清晰、易读的信息层级。' },
   { key: 'size', label: '尺寸', english: 'Size', groups: ['size', 'component-size'], description: '以统一的尺寸刻度组织间距、图标与控件，保持界面节奏一致。' },
   { key: 'radius', label: '圆角', english: 'Radius', groups: ['border-radius'], description: '根据组件体量与容器形态选择圆角，保持界面的形状语言一致。' },
   { key: 'shadow', label: '阴影', english: 'Shadow', groups: ['shadow'], description: '使用不同层级的投影表达浮起关系，为浮层和重点内容建立空间层次。' },
 ];
 const groupDescriptions: Record<string, string> = {
-  primary: '用于主要操作、选中状态与品牌强调。', success: '用于成功、完成与正向反馈。', warning: '用于提醒、注意与风险提示。', error: '用于错误、失败与危险操作。', link: '用于链接与信息提示。', data: '用于数据区分与辅助信息。',
+  primary: '用于主要操作、选中状态与品牌强调。', success: '用于成功、完成与正向反馈。', warning: '用于提醒、注意与风险提示。', error: '用于错误、失败与危险操作。', data: '用于区分数据、标识链接与提示信息。',
   'text-color': '根据内容的重要程度选择文字与图标颜色。', 'background-color': '区分页面、容器、组件和遮罩的背景层级。', 'border-color': '用于组件边界、内容分隔与交互状态。', 'fill-color': '用于中性的填充区域与弱化状态。',
   'font-family': '界面文字与数字内容使用的字体。', 'font-weight': '通过字重区分正文、强调信息与标题。', 'font-size': '从辅助信息到标题的字号刻度。', 'line-height': '与对应字号配合，保持阅读节奏与垂直对齐。', size: '基础尺寸可通过间距、图标等语义变量引用。', 'component-size': '按钮、输入框等控件的高度刻度。', 'border-radius': '从直角到全圆角的完整刻度。', shadow: '每个投影由颜色、偏移、模糊与扩散五个变量组成。',
 };

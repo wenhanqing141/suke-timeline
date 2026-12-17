@@ -39,7 +39,7 @@ const getCategory = (record: FigmaVariableRecord) => {
   if (name.startsWith('基础投影/')) return '阴影';
   if (name.startsWith('主题色/')) return '主色';
   if (name.startsWith('功能色/')) {
-    return ({ '1': '成功色', '2': '错误色', '3': '警示色', '4': '警示色', '5': '链接色', '6': '数据色' } as Record<string, string>)[key] || '数据色';
+    return ({ '1': '成功色', '2': '错误色', '3': '警示色', '4': '警示色', '5': '数据色', '6': '数据色' } as Record<string, string>)[key] || '数据色';
   }
   if (name.startsWith('背景色/') || (name.includes('/gray/') && key === '7') || name.includes('/common/white')) return '背景颜色';
   if (name.includes('/gray/') && ['4', '5', '6'].includes(key)) return '填充颜色';
@@ -50,14 +50,11 @@ const getCategory = (record: FigmaVariableRecord) => {
   if (name.includes('/status/success')) return '成功色';
   if (name.includes('/status/warning') || name.includes('/status/caution')) return '警示色';
   if (name.includes('/status/error')) return '错误色';
-  if (name.includes('/status/info')) return '链接色';
-  if (name.includes('/status/accent')) return '数据色';
+  if (name.includes('/status/info') || name.includes('/status/accent')) return '数据色';
   if (name.includes('/success/')) return '成功色';
   if (name.includes('/warning/') || name.includes('/caution/')) return '警示色';
   if (name.includes('/error/')) return '错误色';
-  if (name.includes('/info/')) return '链接色';
-  if (name.includes('/progress/')) return '链接色';
-  if (name.includes('/accent/')) return '数据色';
+  if (name.includes('/info/') || name.includes('/progress/')) return '数据色';
   if (name.includes('/accent/') || name.includes('/auxiliary/') || name.startsWith('辅助色/')) return '数据色';
   if (name.startsWith('遮罩/')) return '背景颜色';
   if (record.collection === 'font 字体') {
@@ -83,8 +80,12 @@ const getUsageDescription = (record: FigmaVariableRecord, category: string) => {
   if (category === '成功色') return '成功状态';
   if (category === '警示色') return '警示状态';
   if (category === '错误色') return '错误状态';
-  if (category === '链接色') return '链接和信息状态';
-  if (category === '数据色') return '数据展示和辅助信息';
+  if (category === '数据色') {
+    const source = record.alias ?? name;
+    if (source === '基础色/status/info') return '链接、信息提示和配音轨道';
+    if (source === '基础色/status/accent') return '数据展示和课件轨道';
+    return '数据展示和辅助信息';
+  }
   if (category === '文字颜色') {
     const textUsage: Record<string, string> = { primary: '主要文字，用于标题与正文', secondary: '次要文字，用于辅助说明', placeholder: '占位文字与弱提示信息', disabled: '禁用状态文字', brand: '品牌色文字，用于链接与强调', anti: '深色背景上的反色文字' };
     const iconUsage: Record<string, string> = { primary: '主要图标', secondary: '次要图标', disabled: '禁用状态图标', brand: '品牌色图标' };
@@ -140,9 +141,9 @@ const toItem = (record: FigmaVariableRecord): DesignVariable => {
 };
 
 const records = figmaVariableData.records as FigmaVariableRecord[];
-const categoryOrder = ['主色', '成功色', '警示色', '错误色', '链接色', '数据色', '边框颜色', '填充颜色', '文字颜色', '背景颜色', '字体', '字重', '字体大小', '行高', '尺寸', '组件尺寸', '边框宽度', '边框圆角', '阴影'];
-const categoryKeys: Record<string, string> = { '主色': 'primary', '成功色': 'success', '警示色': 'warning', '错误色': 'error', '链接色': 'link', '数据色': 'data', '边框颜色': 'border-color', '填充颜色': 'fill-color', '文字颜色': 'text-color', '背景颜色': 'background-color', '字体': 'font-family', '字重': 'font-weight', '字体大小': 'font-size', '行高': 'line-height', '尺寸': 'size', '组件尺寸': 'component-size', '边框宽度': 'border-width', '边框圆角': 'border-radius', '阴影': 'shadow' };
-const mergeableCategories = new Set(['主色', '成功色', '警示色', '错误色', '链接色', '数据色', '边框颜色', '填充颜色', '文字颜色', '背景颜色', '尺寸']);
+const categoryOrder = ['主色', '成功色', '警示色', '错误色', '数据色', '边框颜色', '填充颜色', '文字颜色', '背景颜色', '字体', '字重', '字体大小', '行高', '尺寸', '组件尺寸', '边框宽度', '边框圆角', '阴影'];
+const categoryKeys: Record<string, string> = { '主色': 'primary', '成功色': 'success', '警示色': 'warning', '错误色': 'error', '数据色': 'data', '边框颜色': 'border-color', '填充颜色': 'fill-color', '文字颜色': 'text-color', '背景颜色': 'background-color', '字体': 'font-family', '字重': 'font-weight', '字体大小': 'font-size', '行高': 'line-height', '尺寸': 'size', '组件尺寸': 'component-size', '边框宽度': 'border-width', '边框圆角': 'border-radius', '阴影': 'shadow' };
+const mergeableCategories = new Set(['主色', '成功色', '警示色', '错误色', '数据色', '边框颜色', '填充颜色', '文字颜色', '背景颜色', '尺寸']);
 
 const mergeItems = (items: DesignVariable[]) => {
   const merged = new Map<string, DesignVariable>();

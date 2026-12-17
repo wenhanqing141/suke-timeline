@@ -4,7 +4,6 @@
   --tl-muted: var(--suke-color-text-tertiary);
   --tl-line: var(--suke-color-border-subtle);
   --tl-soft: var(--suke-color-surface-hover);
-  --tl-blue: var(--suke-color-brand-light);
   --tl-active-stroke: 1.5px;
 }
 .suke-wb .i-icon {
@@ -298,16 +297,16 @@
   align-items: center;
 }
 .tl-voice {
-  --track-color: var(--suke-color-brand);
-  --tone: 15%;
+  --track-color: var(--suke-color-info);
+  --track-opacity: 15%;
 }
 .tl-course {
-  --track-color: color-mix(in srgb, var(--suke-color-accent) 66%, var(--suke-color-brand));
-  --tone: 10%;
+  --track-color: var(--suke-color-accent);
+  --track-opacity: 10%;
 }
 .tl-media {
   --track-color: var(--suke-color-success);
-  --tone: 18%;
+  --track-opacity: 18%;
 }
 .tl-row .tl-label {
   box-sizing: border-box;
@@ -405,8 +404,8 @@
 .tl-clip {
   display: flex;
   align-items: center;
-  color: color-mix(in srgb, var(--track-color) 60%, var(--tl-ink));
-  background: color-mix(in srgb, var(--track-color) var(--tone), var(--suke-color-surface));
+  color: var(--track-color);
+  background-color: rgb(from var(--track-color) r g b / var(--track-opacity));
   cursor: grab;
   touch-action: none;
   padding: 0;
@@ -423,7 +422,7 @@
 .tl-clip[data-clip='transition'] {
   background-image: repeating-linear-gradient(
     45deg,
-    color-mix(in srgb, var(--track-color) 13%, transparent) 0 1px,
+    rgb(from var(--track-color) r g b / 13%) 0 1px,
     transparent 1px 6px
   );
 }
@@ -438,8 +437,6 @@
 .tl-clip[aria-pressed='true'] {
   box-shadow: inset 0 0 0 var(--tl-active-stroke) var(--tl-brand);
   outline-color: transparent;
-  background: var(--tl-blue);
-  color: color-mix(in srgb, var(--tl-brand) 72%, var(--tl-ink));
   font-weight: var(--suke-font-weight-semibold);
 }
 .tl-trim {

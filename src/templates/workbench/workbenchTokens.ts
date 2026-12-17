@@ -26,7 +26,7 @@ export const workbenchCssVars = {
   '--suke-wb-title': '#131B26',
   '--suke-wb-tool-label': '#474C59',
   '--suke-wb-slide-active': '#3A57FA',
-  '--suke-wb-track-background': 'color-mix(in srgb, var(--suke-color-surface-hover) 66%, var(--suke-color-surface))',
+  '--suke-wb-track-background': 'rgb(from var(--suke-color-surface-hover) r g b / 66%)',
   '--suke-wb-placeholder': '#FF0000',
   '--suke-wb-cta-fill': 'linear-gradient(146.5092227deg, #0095ff 2.6457%, #3f3fff 49.439%, #ac59ff 96.232%)',
   '--suke-wb-cta-shadow': '0 2px 4px #0d18391a',
