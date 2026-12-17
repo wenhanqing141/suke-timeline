@@ -1,7 +1,7 @@
 import { defineComponent, ref } from 'vue';
 import { SpecInputNumber, SpecSelect, SpecSwitch } from '../../components';
 import { materials } from './workbenchData';
-import { canBind, end, retime, round, type Mode } from './timelineModel';
+import { canBind, canTrim, end, retime, round, type Mode } from './timelineModel';
 import type { Editor } from './editor';
 
 /** Stage a single timeline edit until the user confirms it or leaves the field. */
@@ -79,7 +79,7 @@ export const TimingControls = defineComponent(
           label={label}
           stepper
           min={side === 'end' ? round(o.start + 0.01) : 0}
-          disabled={locked || (side === 'end' && video)}
+          disabled={locked || (side === 'end' && !canTrim(o))}
           onError={e.notify}
           onSave={(n) => {
             if (side === 'start' && n < 0) return e.notify('开始时间不能小于 0 秒');

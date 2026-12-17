@@ -7,6 +7,8 @@ import {
   duration,
   end,
   canBind,
+  canTrim,
+  courseKey,
   removeItem,
   changeMode,
   trackOrder,
@@ -50,16 +52,18 @@ assert.equal(end(get(retime(base, 'star', 'move', 2), 'star')), 6);
 assert.equal(end(get(retime(base, 'star', 'left', 2), 'star')), 4);
 assert.equal(get(retime(base, 'frame', 'right', 15), 'frame').mode, 'custom');
 assert.equal(retime(base, 'transition', 'move', 4), base);
-const leftTrimmed = retime(base, 'video', 'left', 13.25);
-assert.deepEqual(get(leftTrimmed, 'video'), { ...items[2], start: 13.25, duration: 6.75 });
-const rightTrimmed = retime(leftTrimmed, 'video', 'right', 18);
-assert.deepEqual(get(rightTrimmed, 'video'), { ...items[2], start: 13.25, duration: 4.75 });
-assert.equal(visibleAt(get(rightTrimmed, 'video'), 13.24), false);
-assert.equal(visibleAt(get(rightTrimmed, 'video'), 13.25), true);
-assert.equal(visibleAt(get(rightTrimmed, 'video'), 18), false);
-assert.equal(end(get(retime(rightTrimmed, 'video', 'move', 10), 'video')), 14.75);
-assert.equal(get(retime(base, 'video', 'right', 11), 'video').duration, 0.01);
-assert.equal(get(retime(base, 'video', 'left', 21), 'video').start, 19.99);
+assert.equal(canTrim(get(base, 'video')), false);
+assert.equal(canTrim(get(base, 'guide')), true);
+assert.equal(retime(base, 'video', 'left', 13.25), base);
+assert.equal(retime(base, 'video', 'right', 18), base);
+const movedVideo = get(retime(base, 'video', 'move', 13.25), 'video');
+assert.deepEqual(movedVideo, { ...items[2], start: 13.25 });
+assert.equal(visibleAt(movedVideo, 13.24), false);
+assert.equal(visibleAt(movedVideo, 13.25), true);
+assert.equal(visibleAt(movedVideo, 21.25), false);
+assert.equal(get(retime(base, 'video', 'move', -1), 'video').duration, 8);
+assert.equal(get(retime(base, 'guide', 'right', 11), 'guide').duration, 1);
+assert.equal(get(retime(base, 'guide', 'left', 21), 'guide').start, 12.99);
 assert.equal(retime(base, 'embedded', 'right', 18), base);
 assert.equal(retime(base, 'embedded', 'move', 20).effects[1].start, 4);
 assert.equal(duration(retime(base, 'embedded', 'move', 20)), 43.65);
@@ -75,11 +79,13 @@ assert.equal(canBind(p, 'video', 'guide'), false);
 assert.equal(canBind(p, 'star', 'star'), false);
 assert.equal(retime(p, 'frame', 'move', 4), p);
 assert.equal(retime(p, 'frame', 'left', 14), p);
-const stretched = retime(retime(p, 'video', 'left', 10), 'video', 'right', 39);
-assert.equal(duration(stretched), 39);
+assert.equal(canTrim(get(p, 'frame')), false);
+assert.equal(retime(p, 'video', 'right', 39), p);
+const shifted = retime(p, 'video', 'move', 31);
+assert.equal(duration(shifted), 39);
 for (const id of ['video', 'frame', 'star']) {
-  assert.equal(get(stretched, id).start, 10);
-  assert.equal(end(get(stretched, id)), 39);
+  assert.equal(get(shifted, id).start, 31);
+  assert.equal(end(get(shifted, id)), 39);
 }
 assert.deepEqual([...relations(p.items, 'frame')], ['video', 'star']);
 assert.deepEqual(
@@ -104,6 +110,21 @@ assert.equal(muted.lastVolume, 35);
 assert.equal(muted.volume, 0);
 assert.deepEqual(volumePatch(muted, muted.lastVolume), { volume: 35, lastVolume: 35 });
 assert.equal(duration({ ...base, items: [], effects: [], voice: [] }), 5);
+// Sentences keep their duration, script order and independent gaps.
+const narration = normalize({ ...base, voice: voiceTrack('第一句。第二句。第三句。第四句。', 40) });
+const delayed = retime(narration, 'voice-1', 'move', 12.35);
+assert.deepEqual(delayed.voice.map((v) => v.start), [0, 12.35, 22.35, 32.35]);
+assert.deepEqual(delayed.voice.map((v) => v.duration), [10, 10, 10, 10]);
+assert.equal(duration(delayed), 42.35);
+assert.equal(end(get(delayed, 'frame')), 42.35);
+assert.equal(courseKey(delayed), courseKey(narration));
+assert.deepEqual(narration.voice.map((v) => v.start), [0, 10, 20, 30]);
+assert.equal(retime(narration, 'voice-0', 'left', 1), narration);
+assert.equal(retime(narration, 'voice-0', 'right', 3), narration);
+assert.equal(retime(narration, 'voice-0', 'move', -2), narration);
+const clamped = retime(delayed, 'voice-1', 'move', 4);
+assert.deepEqual(clamped.voice.map((v) => v.start), [0, 10, 22.35, 32.35]);
+assert.deepEqual(retime(clamped, 'voice-0', 'move', 1).voice.map((v) => v.start), [1, 11, 22.35, 32.35]);
 // Visual separation must never change the real in/out times.
 const closeSpans = [
   { start: 0, duration: 1 },

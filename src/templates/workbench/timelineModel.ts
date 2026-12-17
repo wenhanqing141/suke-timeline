@@ -55,9 +55,10 @@ export function duration(p: LessonPage) {
   const custom = p.customDuration ?? (maySetDuration(p) && !p.items.some((o) => o.mode === 'custom') ? 5 : 0);
   return Math.max(minDuration(p), custom);
 }
-export function findClip(p: LessonPage, id: string) {
-  return p.items.find((o) => o.id === id) ?? p.effects.find((o) => o.id === id);
+export function findClip(p: LessonPage, id: string): Material | Clip | undefined {
+  return p.items.find((o) => o.id === id) ?? p.effects.find((o) => o.id === id) ?? p.voice.find((o) => o.id === id);
 }
+export const canTrim = (item: Material) => item.material !== 'video' && item.mode !== 'bind';
 export function canBind(p: LessonPage, id: string, target: string) {
   const owner = p.items.find((o) => o.id === id);
   if (!owner || owner.material === 'video') return false;
@@ -155,19 +156,35 @@ export function removeItem(p: LessonPage, id: string) {
     .map((o) => (o.target === id ? { ...o, mode: 'custom' as const, target: undefined } : o));
   return normalize({ ...p, items });
 }
+
+// Keep narration in script order. Gaps absorb movement before the next sentence needs to shift.
+function moveVoice(p: LessonPage, index: number, value: number): LessonPage {
+  const start = Math.max(value, index ? end(p.voice[index - 1]) : 0);
+  if (start === p.voice[index].start) return p;
+  const voice = p.voice.slice();
+  voice[index] = { ...voice[index], start };
+  for (let i = index + 1; i < voice.length; i++) {
+    const earliest = end(voice[i - 1]);
+    if (voice[i].start >= earliest) break;
+    voice[i] = { ...voice[i], start: earliest };
+  }
+  return normalize({ ...p, voice });
+}
+
 export function retime(p: LessonPage, id: string, edge: Edge, seconds: number): LessonPage {
   const clip = findClip(p, id);
   if (!clip || id === 'transition' || !Number.isFinite(seconds)) return p;
   const value = round(Math.max(0, seconds));
-  const o = p.items.find((o) => o.id === id);
-  if (!o)
-    return edge === 'move'
-      ? normalize({ ...p, effects: p.effects.map((e) => (e.id === id ? { ...e, start: value } : e)) })
-      : p;
-  if (o.mode === 'bind') return p;
-  const start = edge === 'move' ? value : edge === 'left' ? Math.min(value, round(end(o) - 0.01)) : o.start;
-  const length = edge === 'move' ? o.duration : Math.max(0.01, round((edge === 'left' ? end(o) : value) - start));
-  if (o.start === start && o.duration === length) return p;
+  if (!('material' in clip)) {
+    if (edge !== 'move' || value === clip.start) return p;
+    const voiceIndex = p.voice.indexOf(clip);
+    if (voiceIndex !== -1) return moveVoice(p, voiceIndex, value);
+    return normalize({ ...p, effects: p.effects.map((e) => (e.id === id ? { ...e, start: value } : e)) });
+  }
+  if (edge === 'move' ? clip.mode === 'bind' : !canTrim(clip)) return p;
+  const start = edge === 'move' ? value : edge === 'left' ? Math.min(value, round(end(clip) - 0.01)) : clip.start;
+  const length = edge === 'move' ? clip.duration : Math.max(0.01, round((edge === 'left' ? end(clip) : value) - start));
+  if (clip.start === start && clip.duration === length) return p;
   return updateItem(p, id, { start, duration: length, mode: 'custom' });
 }
 export function snap(p: LessonPage, clip: Clip, edge: Edge, value: number, now: number, scale: number) {

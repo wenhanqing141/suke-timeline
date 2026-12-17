@@ -6,6 +6,7 @@ import { suKeTokens } from '../../tokens';
 import { asset, type TimelineContext } from './workbenchData';
 import { workbenchSize } from './workbenchTokens';
 import {
+  canTrim,
   duration,
   end,
   fmt,
@@ -135,9 +136,7 @@ export const TimelinePanel = defineComponent(
     function reveal() {
       const el = scroll.value;
       if (!el || !e.selected || drag) return;
-      const row = Array.from(el.querySelectorAll<HTMLElement>('[data-track]')).find(
-        (r) => r.dataset.track === e.selected,
-      );
+      const row = el.querySelector('.tl-clip[aria-pressed="true"]')?.closest<HTMLElement>('.tl-row');
       if (!row) return;
       const top = row.offsetTop,
         bottom = top + row.offsetHeight;
@@ -305,18 +304,65 @@ export const TimelinePanel = defineComponent(
       left: clip.start * scale.value + 'px',
       width: Math.max(1, clip.duration * scale.value) + 'px',
     });
-    function row(clip: Clip, material?: Material) {
-      const selected = clip.id === e.selected;
+    function clipBar(
+      clip: Clip,
+      options: { material?: Material; target?: Material; voiceStyle?: ReturnType<typeof pos> },
+    ) {
+      const { material, target, voiceStyle } = options;
       const locked = clip.id === 'transition';
-      const target = material?.target ? e.page.items.find((o) => o.id === material.target) : undefined;
       const timing = fmt(clip.start) + '–' + fmt(end(clip)) + ' 秒';
       const title =
         clip.name +
         ' · ' +
         timing +
         (locked ? ' · 已锁定' : target ? ' · 跟随 ' + target.name : material?.mode === 'follow' ? ' · 跟随本页' : '');
-      const resizable = material && material.mode !== 'bind';
-      const width = clip.duration * scale.value;
+      const resizable = material && canTrim(material);
+      const label = voiceStyle ? clip.name.replace(/[。！？，]$/, '') : clip.name;
+      return (
+        <div
+          key={clip.id}
+          class={[
+            'tl-clip',
+            {
+              'is-locked': locked || target,
+              'is-bound': !!target,
+              'is-narrow': clip.duration * scale.value < 56,
+              'is-moving': active.value === clip.id,
+            },
+          ]}
+          style={voiceStyle ?? pos(clip)}
+          role="button"
+          tabindex={0}
+          aria-label={title}
+          aria-pressed={clip.id === e.selected}
+          data-clip={clip.id}
+          onKeydown={(ev) => adjust(ev, clip)}
+          onPointerdown={(ev) => start(ev, clip)}
+        >
+          {resizable && (
+            <span
+              class="tl-trim start"
+              data-edge="left"
+              title="调整开始时间"
+              onPointerdown={(ev) => start(ev, clip, 'left')}
+            />
+          )}
+          <SpecTooltip class="tl-clip-text" overflowText={label}>
+            {clip.name}
+          </SpecTooltip>
+          {resizable && (
+            <span
+              class="tl-trim finish"
+              data-edge="right"
+              title="调整结束时间"
+              onPointerdown={(ev) => start(ev, clip, 'right')}
+            />
+          )}
+        </div>
+      );
+    }
+    function row(clip: Clip, material?: Material) {
+      const target = material?.target ? e.page.items.find((o) => o.id === material.target) : undefined;
       return {
         id: clip.id,
         kind: material ? 'tl-media' : 'tl-course',
@@ -333,43 +379,7 @@ export const TimelinePanel = defineComponent(
         ),
         lane: (
           <div class="tl-lane" onPointerdown={(ev) => start(ev)}>
-            <div
-              class={[
-                'tl-clip',
-                {
-                  'is-locked': locked || target,
-                  'is-bound': !!target,
-                  'is-narrow': width < 56,
-                  'is-moving': active.value === clip.id,
-                },
-              ]}
-              style={pos(clip)}
-              role="button"
-              tabindex={0}
-              aria-label={title}
-              aria-pressed={selected}
-              data-clip={clip.id}
-              onKeydown={(ev) => adjust(ev, clip)}
-              onPointerdown={(ev) => start(ev, clip)}
-            >
-              {resizable && (
-                <span
-                  class="tl-trim start"
-                  data-edge="left"
-                  title="调整开始时间"
-                  onPointerdown={(ev) => start(ev, clip, 'left')}
-                />
-              )}
-              <SpecTooltip class="tl-clip-text" overflowText={clip.name} />
-              {resizable && (
-                <span
-                  class="tl-trim finish"
-                  data-edge="right"
-                  title="调整结束时间"
-                  onPointerdown={(ev) => start(ev, clip, 'right')}
-                />
-              )}
-            </div>
+            {clipBar(clip, { material, target })}
           </div>
         ),
       };
@@ -464,11 +474,7 @@ export const TimelinePanel = defineComponent(
         lane: (
           <div class="tl-lane" onPointerdown={(ev) => start(ev)}>
             {segments.length ? (
-              segments.map((v, i) => (
-                <SpecTooltip key={v.id} style={voices[i]} class="tl-block" overflowText={v.name.replace(/[。！？，]$/, '')}>
-                  {v.name}
-                </SpecTooltip>
-              ))
+              segments.map((v, i) => clipBar(v, { voiceStyle: voices[i] }))
             ) : (
               <span class="tl-empty">暂无配音</span>
             )}
@@ -611,7 +617,7 @@ export const TimelinePanel = defineComponent(
               </span>
             )}
             {e.status && (
-              <span class="tl-state" role="status">
+              <span class={['tl-state', { 'is-ready': e.ready }]} role="status">
                 <i class="suke-wb__line" aria-hidden="true" />
                 {toolbarIcon('info')}
                 <SpecTooltip overflowText={e.status} />
