@@ -136,12 +136,15 @@
   min-width: 0;
   flex-shrink: 1;
   gap: var(--suke-spacing-4);
-  color: var(--suke-color-warning);
+  color: var(--suke-color-text-secondary);
   font-size: var(--suke-font-size-md);
   line-height: var(--suke-line-height-md);
   font-weight: var(--suke-font-weight-regular);
 }
-.tl-state.is-ready {
+.tl-state .tl-glyph {
+  color: var(--suke-color-warning);
+}
+.tl-state.is-ready .tl-glyph {
   color: var(--suke-color-success);
 }
 .tl-state .suke-wb__line {
@@ -152,6 +155,9 @@
 .tl-state .tl-glyph svg {
   width: var(--suke-size-14);
   height: var(--suke-size-14);
+}
+.tl-state .tl-glyph :is(svg, g) > path {
+  fill: currentColor;
 }
 :is(.tl-state, .tl-label, .tl-clip-text, .wb-mine) > span:not(.i-icon, .tl-glyph, .tl-link),
 .tl-block,

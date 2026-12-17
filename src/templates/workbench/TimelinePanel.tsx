@@ -41,7 +41,7 @@ type Drag = {
 };
 const minZoom = 24;
 const maxZoom = 100;
-const toolbarIcon = (name: '试听' | 'info') => {
+const toolbarIcon = (name: '试听' | '成功' | '错误') => {
   const icon = figmaIconSvgs.icons[name];
   return <span class="tl-glyph" aria-hidden="true" data-figma-node={icon.figmaId} innerHTML={icon.svg} />;
 };
@@ -619,7 +619,7 @@ export const TimelinePanel = defineComponent(
             {e.status && (
               <span class={['tl-state', { 'is-ready': e.ready }]} role="status">
                 <i class="suke-wb__line" aria-hidden="true" />
-                {toolbarIcon('info')}
+                {toolbarIcon(e.ready ? '成功' : '错误')}
                 <SpecTooltip overflowText={e.status} />
               </span>
             )}
